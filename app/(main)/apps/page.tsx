@@ -8,7 +8,7 @@ import InstallPanel from "@/components/apps/InstallPanel";
 import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/apps`;
-const title = "Get Toolkitties on Any Device — Desktop, Android, iPhone & iPad | Toolkitties";
+const title = "Get the Toolkitties App: Desktop and Mobile | Toolkitties";
 const description = "Install Toolkitties as a free app on your desktop, laptop, Android phone, iPhone or iPad. No app store, no download, no signup — just a faster way to open it.";
 
 export const metadata: Metadata = {

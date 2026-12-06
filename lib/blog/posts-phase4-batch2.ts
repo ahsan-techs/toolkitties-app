@@ -287,7 +287,7 @@ export const phase4Batch2: Post[] = [
   {
     slug: "convert-spreadsheet-rows-to-json",
     title: "How to Convert a Spreadsheet (CSV) Into JSON",
-    seoTitle: "Convert CSV to JSON Online Free | Toolkitties",
+    seoTitle: "How to Convert a CSV Into JSON, Free | Toolkitties",
     description: "Turn spreadsheet rows into structured JSON data for an API, a config file, or a script.",
     tool: "csv-to-json",
     category: "Writing",

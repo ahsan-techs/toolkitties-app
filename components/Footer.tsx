@@ -63,6 +63,36 @@ export default function Footer() {
             </nav>
           ))}
         </div>
+
+        <div className="mt-10 grid gap-x-8 gap-y-8 border-t border-ink/10 pt-8 sm:grid-cols-3">
+          <nav aria-label="Guides">
+            <p className="font-display text-sm font-semibold text-ink">Guides</p>
+            <ul className="mt-3 flex flex-col gap-1.5 text-sm text-slate">
+              <li><Link href="/guides/pdf" className="hover:text-moss">PDF guide</Link></li>
+              <li><Link href="/guides/images" className="hover:text-moss">Image guide</Link></li>
+              <li><Link href="/guides/business" className="hover:text-moss">Business guide</Link></li>
+              <li><Link href="/guides/writing" className="hover:text-moss">Writing guide</Link></li>
+              <li><Link href="/guides/privacy" className="hover:text-moss">Privacy guide</Link></li>
+            </ul>
+          </nav>
+          <nav aria-label="Compare">
+            <p className="font-display text-sm font-semibold text-ink">Compare</p>
+            <ul className="mt-3 flex flex-col gap-1.5 text-sm text-slate">
+              <li><Link href="/ilovepdf-alternative-no-limits" className="hover:text-moss">iLovePDF alternative</Link></li>
+              <li><Link href="/smallpdf-alternative-free" className="hover:text-moss">Smallpdf alternative</Link></li>
+              <li><Link href="/blog/pdf24-vs-toolkitties" className="hover:text-moss">PDF24 compared</Link></li>
+              <li><Link href="/blog/dochub-alternative-no-monthly-limit" className="hover:text-moss">DocHub alternative</Link></li>
+              <li><Link href="/blog/camscanner-alternative-free-no-watermark" className="hover:text-moss">CamScanner alternative</Link></li>
+            </ul>
+          </nav>
+          <nav aria-label="Help">
+            <p className="font-display text-sm font-semibold text-ink">Help</p>
+            <ul className="mt-3 flex flex-col gap-1.5 text-sm text-slate">
+              <li><Link href="/solutions/free-pdf-tool-daily-limit-reached" className="hover:text-moss">Hit a daily limit?</Link></li>
+              <li><Link href="/solutions/pdf-file-too-large-to-upload" className="hover:text-moss">PDF too large to upload</Link></li>
+            </ul>
+          </nav>
+        </div>
       </div>
 
       <div className="container-content mt-12 border-t border-ink/10 pt-6">

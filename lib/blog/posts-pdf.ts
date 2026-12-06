@@ -144,7 +144,7 @@ export const pdfPosts: Post[] = [
             "**Shrink the pictures before they go in.** For a PDF built from photos or scans, resize the images first with [Compress Image](/compress-image) and then build the PDF with [Image to PDF](/image-to-pdf).",
             "**Send it in parts.** If the form or email accepts several files, [Split PDF](/split-pdf) divides a big PDF so each part is under the limit.",
           ] },
-          "Run [Compress PDF](/compress-pdf) afterwards if it is still too large.",
+          "Run [Compress PDF](/compress-pdf) afterwards if it is still too large. If a form still says your PDF is too large to upload, see [PDF too large to upload](/solutions/pdf-file-too-large-to-upload).",
         ],
       },
       {

@@ -3,7 +3,7 @@ import DevicePageTemplate from "@/components/apps/DevicePageTemplate";
 import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/apps/desktop`;
-const title = "Install Toolkitties on Desktop & Laptop (Windows, Mac, Linux) | Toolkitties";
+const title = "Install Toolkitties on Windows, Mac and Linux | Toolkitties";
 const description = "Install Toolkitties as a desktop app on Windows, Mac, Linux or Chromebook — one click in Chrome or Edge, free, no download from anywhere else needed.";
 
 export const metadata: Metadata = {

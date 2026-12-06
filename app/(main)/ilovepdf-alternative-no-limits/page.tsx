@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/ilovepdf-alternative-no-limits`;
-const title = "iLovePDF Alternative With No Daily Limits, Free | Toolkitties";
+const title = "iLovePDF Alternative: Free, No Daily Limit | Toolkitties";
 const description = "Hit iLovePDF's daily task limit? Toolkitties merges, compresses and edits PDFs with no daily cap, no upload, and no ads — free.";
 
 export const metadata: Metadata = {

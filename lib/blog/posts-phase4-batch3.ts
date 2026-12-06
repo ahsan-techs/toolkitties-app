@@ -186,7 +186,7 @@ export const phase4Batch3: Post[] = [
     slug: "how-to-rotate-or-flip-an-image",
     title: "How to Rotate or Flip a Sideways Photo",
     seoTitle: "Rotate or Flip an Image Online, Free | Toolkitties",
-    description: "Fix a sideways or upside-down photo, or mirror it, in one click.",
+    description: "Fix a sideways or upside-down photo, or mirror it, in one click. Free, no signup, and the photo stays in your browser.",
     tool: "rotate-image",
     category: "Images",
     emoji: "🔄",

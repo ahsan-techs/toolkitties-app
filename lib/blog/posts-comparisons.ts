@@ -7,7 +7,7 @@ export const comparisonPosts: Post[] = [
   {
     slug: "dochub-alternative-no-monthly-limit",
     title: "A Free DocHub Alternative With No Monthly Signature Limit (2026)",
-    seoTitle: "Free DocHub Alternative, No Monthly Limit on Signatures | Toolkitties",
+    seoTitle: "Free DocHub Alternative, No Signature Limit | Toolkitties",
     description: "Sign a PDF as many times as you need — DocHub's free plan caps you at a handful of signatures a month, Toolkitties' eSign tool doesn't.",
     tool: "esign-pdf",
     category: "Privacy",
@@ -68,7 +68,7 @@ export const comparisonPosts: Post[] = [
   {
     slug: "pdf24-vs-toolkitties",
     title: "PDF24 vs Toolkitties: The Real Difference Isn't the Limit (2026)",
-    seoTitle: "PDF24 vs Toolkitties: Privacy Compared, Not Just Limits | Toolkitties",
+    seoTitle: "PDF24 vs Toolkitties: Privacy Compared | Toolkitties",
     description: "PDF24's online tools don't cap your free usage — but they do upload your file to a server. Here's the one difference that actually matters.",
     tool: "split-pdf",
     category: "Privacy",
@@ -128,7 +128,7 @@ export const comparisonPosts: Post[] = [
   {
     slug: "camscanner-alternative-free-no-watermark",
     title: "A Free CamScanner Alternative With No Watermark (2026)",
-    seoTitle: "Free CamScanner Alternative, No Watermark, No Upload | Toolkitties",
+    seoTitle: "Free CamScanner Alternative, No Watermark | Toolkitties",
     description: "Turn phone photos into a clean PDF without CamScanner's watermark, OCR limit, or cloud upload — free, with no account.",
     tool: "image-to-pdf",
     category: "Privacy",
@@ -189,7 +189,7 @@ export const comparisonPosts: Post[] = [
   {
     slug: "toolkitties-vs-ilovepdf-vs-smallpdf",
     title: "Toolkitties vs iLovePDF vs Smallpdf: Free PDF Tools Compared (2026)",
-    seoTitle: "Toolkitties vs iLovePDF vs Smallpdf: Which Free PDF Tool? | Toolkitties",
+    seoTitle: "Toolkitties vs iLovePDF vs Smallpdf Compared | Toolkitties",
     description: "A side-by-side look at daily limits, file size caps, accounts and privacy across Toolkitties, iLovePDF and Smallpdf's free plans.",
     tool: "merge-pdf",
     category: "Privacy",
@@ -355,7 +355,7 @@ export const comparisonPosts: Post[] = [
   {
     slug: "toolkitties-vs-adobe-acrobat-free-tools",
     title: "Toolkitties vs Adobe Acrobat's Free Online Tools (2026)",
-    seoTitle: "Toolkitties vs Adobe Acrobat Free Online PDF Tools | Toolkitties",
+    seoTitle: "Toolkitties vs Adobe Acrobat Free PDF Tools | Toolkitties",
     description: "What Adobe's free Acrobat online tools actually let you do without an account — and where a browser-based tool like Toolkitties doesn't have that ceiling.",
     tool: "esign-pdf",
     category: "Privacy",

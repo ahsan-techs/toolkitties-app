@@ -8,7 +8,7 @@ import { CONTACT_EMAIL, SITE_URL } from "@/lib/site-config";
 const url = `${SITE_URL}/about`;
 const title = "About Toolkitties: Free, Private Online Tools";
 const description =
-  "Toolkitties is a free set of online tools for PDF, images, text and everyday work. They run in your browser, with no signup, and we are honest about what each tool can do.";
+  "Toolkitties is a free set of online tools for PDF, images, text and everyday work. They run in your browser, with no signup, and we say what each can do.";
 
 export const metadata: Metadata = {
   title,

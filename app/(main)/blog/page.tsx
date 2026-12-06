@@ -7,7 +7,7 @@ import Link from "next/link";
 import { allPosts, type PostCategory } from "@/lib/blog";
 
 const url = "https://toolkitties.com/blog";
-const title = "Guides and Tutorials: PDF, Images and Everyday Tools | Toolkitties";
+const title = "PDF, Image and Everyday Tool Guides | Toolkitties";
 const description = "Step-by-step guides for merging, compressing and splitting PDFs, converting images, writing invoices and more. Free and private.";
 
 export const metadata: Metadata = {

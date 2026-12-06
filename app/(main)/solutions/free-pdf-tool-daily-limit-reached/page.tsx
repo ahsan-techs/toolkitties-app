@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/solutions/free-pdf-tool-daily-limit-reached`;
-const title = "Hit a Daily Limit on a Free PDF Tool? Here's What to Do | Toolkitties";
+const title = "Hit a Free PDF Tool's Daily Limit? What to Do | Toolkitties";
 const description = "Most free PDF tools cap how many tasks you can run per day. Toolkitties has no daily limit, because it processes files in your browser instead of on a server.";
 
 export const metadata: Metadata = {

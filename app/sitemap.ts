@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { allTools, findTool } from "@/lib/tools-data";
 import { toolVariants } from "@/lib/tool-variants";
-import { allPosts } from "@/lib/blog";
+import { allPosts, pillars } from "@/lib/blog";
 import { locales } from "@/lib/i18n/config";
 import { toolTranslations } from "@/lib/i18n/tool-translations";
 
@@ -53,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/apps/android`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${base}/apps/ios`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${base}/blog`, changeFrequency: "weekly", priority: 0.7 },
+    ...pillars.map((p) => ({ url: `${base}/guides/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
     { url: `${base}/ilovepdf-alternative-no-limits`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/smallpdf-alternative-free`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/solutions/pdf-file-too-large-to-upload`, changeFrequency: "monthly", priority: 0.7 },

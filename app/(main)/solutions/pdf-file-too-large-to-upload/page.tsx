@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/solutions/pdf-file-too-large-to-upload`;
 const title = "PDF File Too Large to Upload? Here's a Fix | Toolkitties";
-const description = "Many free PDF tools reject or time out on large files because they have to upload it first. Toolkitties compresses PDFs in your browser, with no upload and no size limit beyond your own device's memory.";
+const description = "Many free PDF tools struggle with large files because they upload them first. Toolkitties compresses PDFs in your browser, with no upload step.";
 
 export const metadata: Metadata = {
   title,

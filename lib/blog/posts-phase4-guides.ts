@@ -196,7 +196,7 @@ export const phase4Guides: Post[] = [
   {
     slug: "how-to-summarize-a-pdf-free-privately",
     title: "How to Summarize a PDF and Ask It Questions — Privately",
-    seoTitle: "Summarize a PDF and Ask Questions, Free & Private | Toolkitties",
+    seoTitle: "Summarize a PDF and Ask Questions, Privately | Toolkitties",
     description: "Get the key points of a document and ask it direct questions, using a small AI model that runs in your browser instead of a cloud API.",
     tool: "ai-pdf-chat",
     category: "PDF",

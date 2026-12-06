@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/smallpdf-alternative-free`;
-const title = "Smallpdf Alternative That's Actually Free, No Limit | Toolkitties";
+const title = "Smallpdf Alternative: Free, No Limit | Toolkitties";
 const description = "Smallpdf's free plan caps you at 2 tasks a day. Toolkitties has no daily limit, no upload, and no account — compress, convert and edit PDFs free.";
 
 export const metadata: Metadata = {

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import HeroSearch from "@/components/HeroSearch";
 import FreeBanner from "@/components/FreeBanner";
@@ -16,6 +17,9 @@ import BackgroundShapes from "@/components/BackgroundShapes";
 import Reveal from "@/components/motion/Reveal";
 import ScrollProgress from "@/components/motion/ScrollProgress";
 import { toolGroups } from "@/lib/tools-data";
+
+// Canonical for the home page only. Do not move this to layout.tsx: it would make every page without its own canonical point to "/".
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
