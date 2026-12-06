@@ -77,6 +77,14 @@ const nextConfig = {
       ...[
         ["/hello-world", "/"],
         ["/sample-page", "/"],
+        // Old WordPress-era URLs that still get search impressions and clicks (seen in Search Console, Dec 2026).
+        // Targets are the tool/page of the same name; the mapping was inferred from the URL names.
+        ["/word-counter-tool", "/word-counter"],
+        ["/qr-code-generator-tool", "/qr-code-generator"],
+        ["/case-converter-tool", "/case-converter"],
+        ["/age-calculator-tool", "/age-calculator"],
+        ["/terms-of-service-2", "/terms"],
+        ["/privacy-policy-2", "/privacy"],
         ["/feed", "/"],
         ["/comments/feed", "/"],
         ["/wp-login.php", "/"],
