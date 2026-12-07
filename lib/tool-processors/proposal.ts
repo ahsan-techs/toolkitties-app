@@ -1,5 +1,3 @@
-import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
-
 // Business proposals are written and turned into a PDF entirely in the browser.
 
 export type ProposalInput = {
@@ -64,6 +62,8 @@ function hexToRgb01(h: string): [number, number, number] {
 }
 
 export async function buildProposalPdf(title: string, p: ProposalInput, accentHex = "#1F5C4C"): Promise<Uint8Array> {
+  // Loaded on demand so pdf-lib (~175 kB gzip) is not part of every tool page's first load.
+  const { PDFDocument, StandardFonts, rgb } = await import("pdf-lib");
   const { header, sections } = composeProposal(p);
   const doc = await PDFDocument.create();
   doc.setTitle(`Proposal: ${title}`.trim());
