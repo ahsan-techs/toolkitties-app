@@ -43,3 +43,28 @@ every tool page. It is now imported inside `buildProposalPdf`.
 
 Not measured (needs real-user or Lighthouse data): LCP, INP, CLS. Add PageSpeed Insights mobile
 results here when available.
+
+## Stage 3 content changes (2026-12-09): what to re-check
+
+Changed: question-style H2s with a 40 to 60 word answer first, in six posts (reduce PDF, merge PDF,
+resize photo, compress for email, write an invoice, are online PDF tools safe); two new posts
+(`resize-photo-for-passport-photo-upload`, `invoice-vs-quotation-vs-proposal`); a "Who is behind
+Toolkitties" section on /about.
+
+Baseline from the Search Console export of 12 Sep to 1 Dec 2026 (impressions / average position):
+
+| Query | Before |
+|---|---|
+| how to reduce pdf file size | 144 / 56.5 |
+| reduce pdf size manually | 89 / 26.2 |
+| is pdf online safe? | 76 / 57.8 |
+| how to write an invoice | 37 / 63.8 |
+| compress pdf for email | 26 / 86 |
+
+How to check on 20 Dec and again in January: Search Console, Performance, Queries, filter by each query
+above and compare position and impressions with this table. Use the same date length (28 days) both
+times. Expect little movement before January: these pages sit on pages 5 to 9 of the results.
+
+The two new posts have no Search Console history. Passport photo figures were read from official
+government pages in December 2026 and must be re-read before they are reused; they are listed in the
+table inside the post.

@@ -155,8 +155,9 @@ export const morePosts: Post[] = [
     sections: [
       {
         id: "steps",
-        heading: "Resize a photo in four steps",
+        heading: "How do I resize a photo to an exact size in pixels?",
         blocks: [
+          "Open [Resize Photo](/resize-image), add your picture, type the width and height you need in pixels, resize and check the preview, then download the new image. To avoid a stretched picture, change the width and height by the same proportion, for example by halving both.",
           { steps: [
             "Open [Resize Photo](/resize-image) and add your picture.",
             "Type the **width** and **height** you need, in pixels.",
@@ -167,7 +168,7 @@ export const morePosts: Post[] = [
       },
       {
         id: "proportions",
-        heading: "Avoid a stretched picture",
+        heading: "How do I resize a photo without stretching it?",
         blocks: [
           "Every image has a ratio between its width and height. If you set a new size with a different ratio, the picture will look squashed or stretched. To keep it natural, change the width and height by the same proportion. For example, halving both keeps the shape.",
           "If a form demands a size with a different ratio, crop first so the right part of the picture is kept, using [Crop Image](/crop-image), then resize.",
@@ -175,16 +176,17 @@ export const morePosts: Post[] = [
       },
       {
         id: "bigger",
-        heading: "Making an image bigger",
+        heading: "Can I make a small image bigger?",
         blocks: [
-          "You can set a larger size, but resizing cannot invent detail that was never captured. An enlarged picture can look soft. It is better to start from the largest original you have.",
+          "Yes, you can set a larger size, but resizing cannot invent detail that was never captured, so an enlarged picture can look soft. It is better to start from the largest original you have. Check the preview before you download, and keep the enlargement modest if the photo starts to look blurry.",
         ],
       },
       {
         id: "file-size",
-        heading: "Resizing and file size",
+        heading: "Does resizing a photo make the file smaller?",
         blocks: [
-          "Fewer pixels usually means a lighter file, so resizing is one of the fastest ways to shrink a big photo. If it is still too large for an upload limit, follow up with [Compress Image](/compress-image).",
+          "Usually yes. Fewer pixels usually means a lighter file, so resizing is one of the fastest ways to shrink a big photo. If it is still too large for an upload limit, follow up with [Compress Image](/compress-image), which lets you set the quality and the largest side.",
+          "Resizing for a passport or ID upload? Read [How to resize a photo for a passport or ID upload](/blog/resize-photo-for-passport-photo-upload) first, because some governments say the photo must stay unaltered.",
         ],
       },
     ],
@@ -359,8 +361,9 @@ export const morePosts: Post[] = [
     sections: [
       {
         id: "include",
-        heading: "What an invoice should include",
+        heading: "What should an invoice include?",
         blocks: [
+          "An invoice should show your details and your client's details, a unique invoice number, the issue and due dates, a clear description, quantity and rate for each item, any tax and the total due, and how to pay with your payment terms. Requirements vary by country and business type.",
           { list: [
             "**Your details:** name or business name, address and contact information.",
             "**Client details:** who you are billing.",
@@ -374,8 +377,9 @@ export const morePosts: Post[] = [
       },
       {
         id: "layout",
-        heading: "How to set out an invoice",
+        heading: "How do I set out an invoice?",
         blocks: [
+          "Put the word Invoice, your name or logo, the invoice number and the issue date at the top. Then show your details and your client's side by side, a table of items with line totals, the subtotal, tax and total due, and finish with the due date, how to pay and any terms.",
           "Order matters as much as content, because the person paying should find the amount and the due date at a glance. A layout that works for most invoices:",
           { steps: [
             "**Top:** the word Invoice, your name or logo, the invoice number and the issue date.",
@@ -398,7 +402,7 @@ export const morePosts: Post[] = [
             "Add tax and any notes, such as payment instructions.",
             "Choose an accent colour, then download the PDF.",
           ] },
-          "Need a price offer before the work starts? [Quotation Generator](/quotation-generator) works the same way.",
+          "Need a price offer before the work starts? [Quotation Generator](/quotation-generator) works the same way. Not sure which document you need? See [Invoice vs quotation vs proposal](/blog/invoice-vs-quotation-vs-proposal).",
         ],
       },
       {
@@ -449,8 +453,9 @@ export const morePosts: Post[] = [
     sections: [
       {
         id: "two-kinds",
-        heading: "Two very different kinds of online tool",
+        heading: "Are online PDF tools safe to use?",
         blocks: [
+          "It depends on the tool. Upload-based tools send your file over the internet to the company's server, while browser-based tools process it on your own device and the file stays there. For contracts, ID scans and bank statements, a browser-based tool means fewer places your document can be seen or stored.",
           "When you use an online PDF or image tool, one of two things happens to your file.",
           { table: { head: ["", "Upload-based tools", "Browser-based tools"], rows: [
             ["Where the work happens", "On the company's server", "On your own device, in the browser"],
@@ -469,8 +474,9 @@ export const morePosts: Post[] = [
       },
       {
         id: "check",
-        heading: "How to check what a tool does",
+        heading: "How can I check whether a tool uploads my file?",
         blocks: [
+          "Open the tool, press F12 to open your browser's developer tools and go to the Network tab. Then add a file, run the tool and look at the requests. A tool that processes locally will not send your file to a server. You can do this on any tool, including ours.",
           "You do not have to take anyone's word for it, including ours. On a computer you can check it yourself:",
           { steps: [
             "Open the tool in your browser and press F12 to open the developer tools.",

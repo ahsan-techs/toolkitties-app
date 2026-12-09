@@ -21,8 +21,9 @@ export const pdfPosts: Post[] = [
     sections: [
       {
         id: "steps",
-        heading: "Merge PDFs in five steps",
+        heading: "How do I combine PDF files into one?",
         blocks: [
+          "Open [Merge PDF](/merge-pdf), add your files, check the previews, drag them into the order you want and press merge. It takes five steps, you do not need to install anything, and your PDFs are merged inside your own browser, so they are never sent to a Toolkitties server.",
           "Combining, joining and merging PDFs all mean the same thing: putting several documents into one PDF file, which is the easiest way to send a contract pack, a set of receipts or a report with its appendices. You do not need to install anything. Here is the full process with [Merge PDF](/merge-pdf), or go straight to the [Combine PDF Files Online](/combine-pdf-files-online-free) page:",
           { steps: [
             "Open **Merge PDF** and add your files. You can pick them from your device, and you can add more than one at a time.",
@@ -49,7 +50,7 @@ export const pdfPosts: Post[] = [
       },
       {
         id: "two-files",
-        heading: "Combine just two PDF files",
+        heading: "How do I merge two PDF files?",
         blocks: [
           "Combining two PDFs is the same process with only two files. Add both, check from the previews which one should come first, drag them into order and merge. If one of the two only needs a few pages, choose those pages before you merge so the result contains only what you want.",
           "If you later need to pull some pages back out of the combined file, [Split PDF](/split-pdf) can extract them.",
@@ -57,9 +58,9 @@ export const pdfPosts: Post[] = [
       },
       {
         id: "phone",
-        heading: "Merge PDFs on your phone",
+        heading: "How do I merge PDFs on my phone?",
         blocks: [
-          "The tool works in a normal phone browser. Open the page, tap to add your PDFs, arrange them and merge. There is no app to install, so it works on both Android and iPhone browsers.",
+          "Open the page in a normal phone browser on Android or iPhone, tap to add your PDFs, arrange them in the order you want and press merge. There is no app to install, and your files are merged inside the browser rather than sent to a server. Save files from messaging apps to your phone first.",
           "If your files are in a messaging app or email, save them to your phone first so you can pick them from the file chooser.",
         ],
       },
@@ -103,8 +104,9 @@ export const pdfPosts: Post[] = [
     sections: [
       {
         id: "steps",
-        heading: "How to compress a PDF",
+        heading: "How do I reduce a PDF's file size?",
         blocks: [
+          "Open [Compress PDF](/compress-pdf), add your file, keep the Recommended level and download the smaller copy. Everything happens in your browser, so the file is not uploaded. If the result is still too big, run the original again with a stronger level, or remove pages you do not need.",
           "Email services and online forms often limit attachment size. When a PDF is over the limit, you do not need special software to make it smaller. Use [Compress PDF](/compress-pdf), or go straight to the [Shrink PDF File Size](/shrink-pdf-file-size-online) or [Compress PDF for Email](/compress-pdf-for-email) pages:",
           { steps: [
             "Open the tool and add your PDF.",
@@ -118,6 +120,7 @@ export const pdfPosts: Post[] = [
         id: "levels",
         heading: "Which compression level should you pick?",
         blocks: [
+          "Start with Recommended: it makes the file smaller and keeps text sharp, which suits most documents. Use Smaller only if the file is still too big, and keep Smallest as the last resort, because it turns pages into pictures and you can no longer select the text.",
           { table: { head: ["Level", "What it does", "Best for"], rows: [
             ["Recommended", "Smaller file, text stays sharp", "Most documents. Try this first."],
             ["Smaller", "Stronger picture compression, text stays sharp", "Files that are still too big after Recommended."],
@@ -136,8 +139,9 @@ export const pdfPosts: Post[] = [
       },
       {
         id: "manually",
-        heading: "Reduce PDF size manually",
+        heading: "How can I reduce PDF size manually?",
         blocks: [
+          "Three changes shrink a PDF by hand: remove pages you do not need, shrink the pictures before they go into the PDF, and send a big file in parts. You can combine them, and you stay in control of the result instead of relying on a compression level.",
           "If you would rather control the result yourself than rely on a compression level, three things change a PDF's size by hand, and you can combine them:",
           { list: [
             "**Remove pages you do not need.** Fewer pages is a smaller file. [Delete PDF Pages](/delete-pdf-pages) takes pages out of the PDF.",
@@ -149,8 +153,9 @@ export const pdfPosts: Post[] = [
       },
       {
         id: "tips",
-        heading: "Tips for hitting an upload limit",
+        heading: "How do I get a PDF under an upload limit?",
         blocks: [
+          "Check the exact limit on the form or email service first. Then compress the file and look at the size of the result, and run the original again with a stronger level if it is still too big. For a very large file, split it into parts or remove pages you do not need.",
           { list: [
             "Check the exact limit on the form or email service before you start.",
             "Compress, then look at the size of the result. If it is still too big, run the original again with a stronger level.",

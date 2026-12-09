@@ -39,6 +39,13 @@ export default function AboutPage() {
     },
     {
       "@context": "https://schema.org",
+      "@type": "Person",
+      name: "Ahsan Ali",
+      url,
+      worksFor: { "@type": "Organization", name: "Toolkitties", url: SITE_URL },
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "Organization",
       name: "Toolkitties",
       url: SITE_URL,
@@ -108,6 +115,16 @@ export default function AboutPage() {
           </ul>
           <p className="mt-4 text-base leading-7 text-slate">
             Browse <Link href="/all-tools" className="bl-link">all tools</Link> or read the <Link href="/blog" className="bl-link">guides and tutorials</Link>.
+          </p>
+        </section>
+
+        <section className="mt-14 max-w-3xl" aria-labelledby="author">
+          <h2 id="author" className="font-display text-2xl font-semibold text-ink">Who is behind Toolkitties</h2>
+          <p className="mt-3 text-base leading-7 text-slate">
+            Toolkitties is built and maintained by <strong className="font-semibold text-ink">Ahsan Ali</strong>. He wrote the site as one custom-coded web app, so every one of the {count} tools follows the same rule: the work happens in your browser, and your files are not uploaded to a Toolkitties server.
+          </p>
+          <p className="mt-3 text-base leading-7 text-slate">
+            Claims are checked before they are published. The <Link href="/blog/resize-photo-for-passport-photo-upload" className="bl-link">passport photo guide</Link>, for example, links to the official government page behind every size it quotes. If you find something that is wrong or out of date, email <a href={`mailto:${CONTACT_EMAIL}`} className="bl-link">{CONTACT_EMAIL}</a> and it will be corrected.
           </p>
         </section>
 

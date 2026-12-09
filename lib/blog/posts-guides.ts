@@ -21,16 +21,18 @@ export const guidePosts: Post[] = [
     sections: [
       {
         id: "limits",
-        heading: "Why PDFs get rejected for size",
+        heading: "Why does my PDF get rejected for size?",
         blocks: [
+          "Email services, job portals and government sites set a maximum attachment size, and PDFs made from phone photos or scans are often many times bigger than the limit. You do not need to retype anything: you make the file lighter without changing what it says.",
           "Email services, job portals, scholarship forms and government sites often set a maximum size for attachments. Phone cameras and scanner apps create large pictures, and a PDF made from them can be many times bigger than the limit. The fix is not to retype anything. You make the file lighter without changing what it says. If you only need the quick version for an email attachment, go straight to [Compress PDF for Email](/compress-pdf-for-email).",
           "Before you do anything, find the real limit. It is usually written next to the upload button or in the instructions. Then check the size of your file in its properties so you know how far you have to go.",
         ],
       },
       {
         id: "ladder",
-        heading: "The step-by-step method: shrink in small steps",
+        heading: "How do I compress a PDF for email?",
         blocks: [
+          "Open [Compress PDF](/compress-pdf), add your file and start with the Recommended level, which makes the file smaller and keeps text sharp. Check the size of the result, and only if it is still too big run the original again with Smaller. Stop as soon as the file is under the limit.",
           "Do not jump straight to the strongest setting. Each step costs some quality, so stop as soon as you are under the limit.",
           { steps: [
             "Open [Compress PDF](/compress-pdf) and add your file.",

@@ -92,8 +92,8 @@ export const toolVariants: ToolVariant[] = [
     slug: "resize-image-for-passport-photo",
     toolSlug: "resize-image",
     name: "Resize Image for Passport Photo",
-    title: "Resize Image for Passport Photo Online Free (600×600) | Toolkitties",
-    description: "Resize a photo to a standard 600×600 passport-photo square — free, private, and processed on your device.",
+    title: "Resize Image for Passport Photo Online, Free | Toolkitties",
+    description: "Resize a photo to the exact pixel size your passport form asks for. It starts at 600×600, so change it for your country. Private, on your device.",
     presetOpts: { width: "600", height: "600" },
   },
 

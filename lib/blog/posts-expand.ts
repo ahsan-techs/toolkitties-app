@@ -19,6 +19,14 @@ export const expansions: Record<string, { sections: Section[]; faqs?: { q: strin
         ],
       },
       {
+        id: "safe",
+        heading: "Is it safe to merge PDF files online?",
+        blocks: [
+          "It depends on the tool. Many online tools upload your files to a server, while others work on your own device. [Merge PDF](/merge-pdf) works inside your browser, so your PDFs are not sent to a Toolkitties server, and you can confirm that yourself in the Network tab of your browser's developer tools.",
+          "For a step-by-step way to check any tool, read [Are online PDF tools safe?](/blog/are-online-pdf-tools-safe).",
+        ],
+      },
+      {
         id: "which-tool",
         heading: "Merge, split or organize: which tool do you need?",
         blocks: [

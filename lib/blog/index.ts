@@ -6,6 +6,7 @@ import { comparisonPosts } from "./posts-comparisons";
 import { phase4Guides } from "./posts-phase4-guides";
 import { phase4Batch2 } from "./posts-phase4-batch2";
 import { phase4Batch3 } from "./posts-phase4-batch3";
+import { stage3Posts } from "./posts-stage3";
 import { expansions } from "./posts-expand";
 
 export type { Post, Block, Section, PostCategory } from "./types";
@@ -13,7 +14,7 @@ export { pillars, findPillar, type Pillar } from "./pillars";
 
 // Newest first. Posts with the same date keep the order they are written in (a stable sort),
 // so the first post in posts-pdf.ts is the featured one on the blog page.
-const merged: Post[] = [...pdfPosts, ...morePosts, ...guidePosts, ...comparisonPosts, ...phase4Guides, ...phase4Batch2, ...phase4Batch3].map((p) => {
+const merged: Post[] = [...pdfPosts, ...morePosts, ...guidePosts, ...comparisonPosts, ...phase4Guides, ...phase4Batch2, ...phase4Batch3, ...stage3Posts].map((p) => {
   const extra = expansions[p.slug];
   return extra ? { ...p, sections: [...p.sections, ...extra.sections], faqs: [...p.faqs, ...(extra.faqs ?? [])] } : p;
 });
