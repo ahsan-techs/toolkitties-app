@@ -68,3 +68,29 @@ times. Expect little movement before January: these pages sit on pages 5 to 9 of
 The two new posts have no Search Console history. Passport photo figures were read from official
 government pages in December 2026 and must be re-read before they are reused; they are listed in the
 table inside the post.
+
+## Title test protocol (Stage 5)
+
+A title test is only worth running on a page that already ranks near the top of page 1 or 2 and gets
+enough impressions, because title wording changes clicks only when people can see the result.
+
+Rules of thumb (my estimate, not a Google rule): position 20 or better, and at least 500 impressions
+in 28 days for the page.
+
+How to run one:
+1. Pick one page and change only its title (`seoTitle`). Change nothing else on that page.
+2. Write down 28 days of impressions, clicks, CTR and position before the change.
+3. Leave it for at least 28 days, then compare the same four numbers for the same length of time.
+4. Only compare CTR if the average position moved by less than 2 places. If it moved more, the
+   result says nothing about the title.
+5. Keep the winner. Test the next page only after this one is finished.
+
+Status on 2026-12-09: no page qualifies. From the 12 Sep to 1 Dec export, the only pages at position
+25 or better with 40 or more impressions were `/apps/android` (551 impressions, position 20.7, mostly
+off-topic queries such as "android app online"), `/unit-converter` (184, position 19.4), the home page
+(137, position 2.3, brand searches) and the old `/about-us/` URL (47, position 5.9). None has 500
+impressions on a topic that a title could change.
+
+Re-check on 20 Dec and in January. The first candidate would be `/blog/how-to-reduce-pdf-file-size`
+(current title: "How to Reduce PDF File Size (Free, in Your Browser)") if it reaches position 20 or better;
+a question-style variant to test against it would be "How Do I Reduce a PDF's File Size? Free, No Upload".
