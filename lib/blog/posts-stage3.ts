@@ -160,4 +160,56 @@ export const stage3Posts: Post[] = [
     ],
     related: ["how-to-write-a-business-proposal", "how-to-write-a-quotation-or-estimate", "how-to-write-an-invoice"],
   },
+  {
+    slug: "free-pdf-tool-limits-compared",
+    title: "Free PDF Tool Limits Compared: iLovePDF, Smallpdf, PDF24, Adobe and Toolkitties",
+    seoTitle: "Free PDF Tool Limits Compared (Dec 2026) | Toolkitties",
+    description: "Free-plan limits, ads, where your file is processed and paid prices for five PDF tools, each fact linked to the company's own page and dated 9 December 2026.",
+    tool: "merge-pdf",
+    category: "Privacy",
+    emoji: "📊",
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    takeaways: [
+      "Free-plan limits differ a lot: per-task caps at iLovePDF, a daily download limit at Smallpdf, one free transaction without an account at Adobe, and no stated limit at PDF24.",
+      "Four of the five tools process your file on their own servers. Toolkitties processes it in your browser.",
+      "Every competitor fact here links to that company's own page and was read on 9 December 2026. Where a page does not say something, the table says so.",
+    ],
+    sections: [
+      {
+        id: "answer",
+        heading: "Which free PDF tools have limits, and how big are they?",
+        blocks: [
+          "It varies a lot. iLovePDF caps files and sizes per task, Smallpdf has a daily download limit, Adobe's online tools give one free transaction without an account, and PDF24 says its tools are free without restriction. Toolkitties has no cap because files are processed in your browser. Details and sources are below.",
+          { table: { head: ["Tool", "Free-plan limits", "Ads", "Where your file is processed", "Paid price", "Source"], rows: [
+            ["Toolkitties", "No cap", "No", "In your browser, not uploaded", "Free", "This site"],
+            ["iLovePDF", "Per-task caps, for example merge up to 25 files and 100 MB, compress 2 files and 200 MB, plus limited document processing", "Yes on the free plan", "On iLovePDF's servers", "$5/month billed annually ($60), or $9 billed monthly", "[Pricing page](https://www.ilovepdf.com/pricing)"],
+            ["Smallpdf", "A daily download limit on most free tools; the number is not published on the pricing page", "Not stated", "On Smallpdf's servers (TLS encrypted)", "A paid plan; no price shown on the page we read", "[Pricing page](https://smallpdf.com/pricing)"],
+            ["PDF24", "None stated: free of charge and without restriction", "Yes, financed by advertising", "On PDF24's servers in Germany, deleted within one hour", "Free", "[PDF24 FAQ](https://tools.pdf24.org/en/faq)"],
+            ["Adobe Acrobat online", "One free transaction without an account, then a limited allowance with a free Adobe ID (Adobe changes the figure). Files up to 100 MB, or 200 MB for PDF to Word and PowerPoint", "Not stated", "Uploaded to Adobe's cloud, deleted soon if you do not sign in", "See Adobe's plans", "[Adobe FAQ](https://helpx.adobe.com/document-cloud/faq/try-acrobat-online-services.html)"],
+          ] } },
+        ],
+      },
+      {
+        id: "how-checked",
+        heading: "How was this comparison checked?",
+        blocks: [
+          "Every competitor fact on this page was read from that company's own page on 9 December 2026, and each row links to it. Where a page does not state something, such as Smallpdf's daily number or its ads, the table says so instead of guessing. We make Toolkitties, so check the links yourself.",
+        ],
+      },
+      {
+        id: "updates",
+        heading: "What if something here is out of date?",
+        blocks: [
+          "Plans change, and the date at the top changes only when we have re-read the linked pages. If you find a fact that is wrong or out of date, tell us through the [About page](/about) and we will correct it. For the longer, tool-by-tool versions, see [Toolkitties vs iLovePDF vs Smallpdf](/blog/toolkitties-vs-ilovepdf-vs-smallpdf), [PDF24 vs Toolkitties](/blog/pdf24-vs-toolkitties) and [Toolkitties vs Adobe Acrobat](/blog/toolkitties-vs-adobe-acrobat-free-tools).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Which free PDF tool has no limit?", a: "PDF24 says its online tools are free without restriction, and Toolkitties has no cap. The difference is where your file goes: PDF24 processes it on its servers in Germany, while Toolkitties processes it in your browser." },
+      { q: "Is this comparison neutral?", a: "No. Toolkitties is one of the tools compared. That is why every competitor fact links to the company's own page, so you can check it." },
+      { q: "Why does the table say 'not stated' for some cells?", a: "Because the company's page did not say. For example, Smallpdf's pricing page lists a daily download limit but not the number, so we did not invent one." },
+    ],
+    related: ["toolkitties-vs-ilovepdf-vs-smallpdf", "pdf24-vs-toolkitties", "toolkitties-vs-adobe-acrobat-free-tools"],
+  },
 ];

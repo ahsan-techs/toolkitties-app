@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/ilovepdf-alternative-no-limits`;
 const title = "iLovePDF Alternative: Free, No Daily Limit | Toolkitties";
-const description = "Hit iLovePDF's daily task limit? Toolkitties merges, compresses and edits PDFs with no daily cap, no upload, and no ads — free.";
+const description = "Hit a limit on iLovePDF's free plan? Toolkitties merges, compresses and edits PDFs with no daily cap, no upload and no ads. Free.";
 
 export const metadata: Metadata = {
   title,
@@ -52,7 +52,7 @@ export default function Page() {
         <header className="max-w-3xl">
           <p className="inline-block rounded-full border border-moss/20 bg-white/60 px-4 py-1.5 text-sm font-medium text-moss">iLovePDF alternative</p>
           <h1 className="mt-4 font-display text-4xl font-semibold leading-tight text-ink md:text-5xl">
-            Hit iLovePDF&apos;s daily limit? Switch to a PDF tool with none.
+            Hit a limit on iLovePDF&apos;s free plan? Try a PDF tool with none.
           </h1>
           <p className="mt-4 text-base text-slate md:text-lg">
             Toolkitties merges, compresses, splits, signs and protects PDFs — free, with no daily task limit, no ads, and no upload to a
@@ -76,15 +76,15 @@ export default function Page() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-ink/10 bg-white">
-                <tr><td className="px-4 py-3 text-slate">Daily task limit</td><td className="px-4 py-3 font-medium text-ink">None</td><td className="px-4 py-3 text-slate">Limited, varies by task</td></tr>
-                <tr><td className="px-4 py-3 text-slate">File uploaded to a server</td><td className="px-4 py-3 font-medium text-ink">No — processed in your browser</td><td className="px-4 py-3 text-slate">Yes</td></tr>
+                <tr><td className="px-4 py-3 text-slate">Free-plan limits</td><td className="px-4 py-3 font-medium text-ink">None</td><td className="px-4 py-3 text-slate">Per-task caps, for example merge up to 25 files and 100 MB, compress 2 files and 200 MB, plus &quot;limited document processing&quot;</td></tr>
+                <tr><td className="px-4 py-3 text-slate">File uploaded to a server</td><td className="px-4 py-3 font-medium text-ink">No — processed in your browser</td><td className="px-4 py-3 text-slate">Yes, processed on iLovePDF&apos;s servers</td></tr>
                 <tr><td className="px-4 py-3 text-slate">Account required</td><td className="px-4 py-3 font-medium text-ink">No</td><td className="px-4 py-3 text-slate">No, for basic tools</td></tr>
                 <tr><td className="px-4 py-3 text-slate">Ads</td><td className="px-4 py-3 font-medium text-ink">No</td><td className="px-4 py-3 text-slate">Yes</td></tr>
-                <tr><td className="px-4 py-3 text-slate">Price for unlimited use</td><td className="px-4 py-3 font-medium text-ink">Free</td><td className="px-4 py-3 text-slate">From $5/month</td></tr>
+                <tr><td className="px-4 py-3 text-slate">Price for unlimited use</td><td className="px-4 py-3 font-medium text-ink">Free</td><td className="px-4 py-3 text-slate">$5/month billed annually ($60), or $9 billed monthly</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="mt-3 text-xs text-slate">Competitor details based on iLovePDF&apos;s published pricing as of October 2026 and may change.</p>
+          <p className="mt-3 text-xs text-slate">iLovePDF details checked on 9 December 2026 against <a href="https://www.ilovepdf.com/pricing" className="bl-link" rel="noopener noreferrer">iLovePDF&apos;s own pricing page</a> (free plan limits, ads, premium prices and per-task caps). Plans change, so check that page before you decide.</p>
         </section>
 
         <section className="mt-14" aria-labelledby="tools">
@@ -102,9 +102,9 @@ export default function Page() {
         <section className="mt-14 max-w-3xl" aria-labelledby="why">
           <h2 id="why" className="font-display text-2xl font-semibold text-ink">Why there&apos;s no limit to hit</h2>
           <p className="mt-3 text-base leading-7 text-slate">
-            Server-based tools like iLovePDF process your file on their infrastructure, which costs them money per task — daily limits exist
-            to manage that cost on the free tier. Toolkitties processes your file in your own browser's memory using your device&apos;s own
-            processing power, so there's no per-task server cost to ration in the first place.
+            Server-based tools like iLovePDF process your file on their own infrastructure, and their free plan sets caps on how much you can process
+            (the numbers are on iLovePDF&apos;s pricing page). Toolkitties processes your file in your own browser&apos;s memory using your device&apos;s own
+            processing power, so there is no per-task server cost to ration in the first place.
           </p>
           <p className="mt-3 text-base leading-7 text-slate">
             Read more in <Link href="/blog/toolkitties-vs-ilovepdf-vs-smallpdf" className="bl-link">our full comparison</Link> or{" "}

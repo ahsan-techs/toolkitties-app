@@ -83,6 +83,7 @@ export default function Footer() {
               <li><Link href="/blog/pdf24-vs-toolkitties" className="hover:text-moss">PDF24 compared</Link></li>
               <li><Link href="/blog/dochub-alternative-no-monthly-limit" className="hover:text-moss">DocHub alternative</Link></li>
               <li><Link href="/blog/camscanner-alternative-free-no-watermark" className="hover:text-moss">CamScanner alternative</Link></li>
+              <li><Link href="/blog/free-pdf-tool-limits-compared" className="hover:text-moss">PDF tool limits compared</Link></li>
             </ul>
           </nav>
           <nav aria-label="Help">

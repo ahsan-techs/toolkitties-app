@@ -3,7 +3,8 @@
 Facts used below were checked against the repository on 2026-11-22: 67 working tools; the PDF and
 image tools process files in the browser; no signup; free. The invoice PDF carries a small
 "Created free with Toolkitties.com" footer line, so no draft claims "no watermark" for everything.
-The site shows ads (EthicalAds), so no draft says "ad-free". Nothing below includes ratings,
+The site contains EthicalAds code that was switched off when checked in December 2026, and ads
+could be turned on later, so no draft says "ad-free". Nothing below includes ratings,
 user counts or rankings.
 
 ## AlternativeTo (one entry for the whole site)
@@ -36,3 +37,16 @@ user counts or rankings.
   I made Toolkitties because most free PDF sites ask you to upload your file. These tools work in
   your browser instead. Tell me which tool you reach for most, and which one is missing.
 - Reminder: ask people to visit and comment, not to upvote.
+
+## DEV Community (#showdev) - write it in your own words, this is an outline
+- Tag: showdev
+- Title idea: I built 67 free tools that run in the browser, so files never get uploaded
+- Points that are true and checked against the repository:
+  - The site is one custom-coded Next.js app with 67 tools; the PDF and image tools process files
+    in the browser.
+  - Say what you learned building it (for example loading pdf-lib only when a tool needs it cut the
+    JavaScript on tool pages from 1,024 kB to 609 kB; measured on 2026-12-09, see docs/seo-measurement.md).
+  - Ask a real question at the end: which tool is missing, which one fails on your files.
+- Keep it a "what I built" post. A how-to belongs under #tutorial and would lose the #showdev tag.
+- Do not paste a list of links or claim rankings, user counts or ratings. None exist in this repo.
+

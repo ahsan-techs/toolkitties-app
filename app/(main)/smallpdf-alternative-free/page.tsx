@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/smallpdf-alternative-free`;
 const title = "Smallpdf Alternative: Free, No Limit | Toolkitties";
-const description = "Smallpdf's free plan caps you at 2 tasks a day. Toolkitties has no daily limit, no upload, and no account — compress, convert and edit PDFs free.";
+const description = "Smallpdf's free plan has a daily download limit. Toolkitties has no daily limit, no upload and no account: compress, convert and edit PDFs free.";
 
 export const metadata: Metadata = {
   title,
@@ -37,8 +37,8 @@ export default function Page() {
       },
       {
         "@type": "Question",
-        name: "Why does Smallpdf limit free users to 2 tasks a day?",
-        acceptedAnswer: { "@type": "Answer", text: "Smallpdf processes files on its own servers, which costs money per task — the 2-task daily cap is how the free tier manages that cost. Toolkitties avoids this by processing files in your browser instead." },
+        name: "Does Smallpdf limit what free users can do?",
+        acceptedAnswer: { "@type": "Answer", text: "Yes. Smallpdf's pricing page lists a daily download limit on most free tools and says the Free plan has limited document downloads. The exact number is not published on that page. Toolkitties has no daily cap, because the work happens in your browser." },
       },
     ],
   };
@@ -52,10 +52,10 @@ export default function Page() {
         <header className="max-w-3xl">
           <p className="inline-block rounded-full border border-moss/20 bg-white/60 px-4 py-1.5 text-sm font-medium text-moss">Smallpdf alternative</p>
           <h1 className="mt-4 font-display text-4xl font-semibold leading-tight text-ink md:text-5xl">
-            2 tasks a day isn&apos;t enough? Here&apos;s a PDF tool with no cap.
+            Hit Smallpdf&apos;s daily limit? Here&apos;s a PDF tool with no cap.
           </h1>
           <p className="mt-4 text-base text-slate md:text-lg">
-            Smallpdf&apos;s free plan limits you to 2 tasks a day. Toolkitties has no daily limit, no file upload, and no account —
+            Smallpdf&apos;s free plan has a daily download limit. Toolkitties has no daily limit, no file upload, and no account —
             compress, convert, sign and edit PDFs as many times as you need, free.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
@@ -76,14 +76,14 @@ export default function Page() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-ink/10 bg-white">
-                <tr><td className="px-4 py-3 text-slate">Tasks per day</td><td className="px-4 py-3 font-medium text-ink">No limit</td><td className="px-4 py-3 text-slate">2</td></tr>
-                <tr><td className="px-4 py-3 text-slate">File uploaded to a server</td><td className="px-4 py-3 font-medium text-ink">No — processed in your browser</td><td className="px-4 py-3 text-slate">Yes</td></tr>
-                <tr><td className="px-4 py-3 text-slate">Account required</td><td className="px-4 py-3 font-medium text-ink">No</td><td className="px-4 py-3 text-slate">No, for basic tools</td></tr>
-                <tr><td className="px-4 py-3 text-slate">Price for unlimited use</td><td className="px-4 py-3 font-medium text-ink">Free</td><td className="px-4 py-3 text-slate">From $10–12/month</td></tr>
+                <tr><td className="px-4 py-3 text-slate">Daily limit</td><td className="px-4 py-3 font-medium text-ink">No limit</td><td className="px-4 py-3 text-slate">A daily download limit on most free tools (the number is not published on the pricing page)</td></tr>
+                <tr><td className="px-4 py-3 text-slate">File uploaded to a server</td><td className="px-4 py-3 font-medium text-ink">No — processed in your browser</td><td className="px-4 py-3 text-slate">Yes, processed on Smallpdf&apos;s servers</td></tr>
+                <tr><td className="px-4 py-3 text-slate">Account required</td><td className="px-4 py-3 font-medium text-ink">No</td><td className="px-4 py-3 text-slate">Some features need one (sharing, for example)</td></tr>
+                <tr><td className="px-4 py-3 text-slate">Price for unlimited use</td><td className="px-4 py-3 font-medium text-ink">Free</td><td className="px-4 py-3 text-slate">A paid plan (Pro or Team), priced on their pricing page</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="mt-3 text-xs text-slate">Competitor details based on Smallpdf&apos;s published pricing as of October 2026 and may change.</p>
+          <p className="mt-3 text-xs text-slate">Smallpdf details checked on 9 December 2026 against <a href="https://smallpdf.com/pricing" className="bl-link" rel="noopener noreferrer">Smallpdf&apos;s own pricing page</a>. That page lists a daily download limit for the Free plan but does not show a number, and it did not show prices when we read it. Plans change, so check it before you decide.</p>
         </section>
 
         <section className="mt-14" aria-labelledby="tools">
@@ -101,7 +101,7 @@ export default function Page() {
         <section className="mt-14 max-w-3xl" aria-labelledby="why">
           <h2 id="why" className="font-display text-2xl font-semibold text-ink">Why Toolkitties doesn&apos;t need a daily cap</h2>
           <p className="mt-3 text-base leading-7 text-slate">
-            Smallpdf's 2-a-day limit on the free plan exists because every task runs on Smallpdf's own servers, which costs them money.
+            Smallpdf&apos;s free plan has a daily download limit, and its tasks run on Smallpdf&apos;s own servers.
             Toolkitties sidesteps that entirely — pdf-lib and pdf.js run as JavaScript inside the page you already have open, so your file
             never leaves your browser and there's no per-task server cost to limit.
           </p>
