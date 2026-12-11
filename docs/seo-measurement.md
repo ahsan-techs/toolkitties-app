@@ -94,3 +94,28 @@ impressions on a topic that a title could change.
 Re-check on 20 Dec and in January. The first candidate would be `/blog/how-to-reduce-pdf-file-size`
 (current title: "How to Reduce PDF File Size (Free, in Your Browser)") if it reaches position 20 or better;
 a question-style variant to test against it would be "How Do I Reduce a PDF's File Size? Free, No Upload".
+
+## Search Console export of 2026-12-11 (last 28 days = 11 Nov to 8 Dec 2026)
+
+This is the baseline for the Stage 3 and Stage 4 changes: those went live on 9 Dec, and the export
+ends on 8 Dec, so it contains no days after them. Stage 1 and Stage 2 went live on about 4 to 5 Dec,
+so only the last 3 to 4 days of the export can have been touched by them.
+
+| Window | Clicks | Impressions | Average position (weighted by impressions) |
+|---|---|---|---|
+| 14 Oct to 10 Nov (from the 12 Sep to 1 Dec export) | 44 | 5,042 | 69.9 |
+| 11 Nov to 8 Dec (this export) | 16 | 8,184 | 45.6 |
+
+The two exports agree on the 21 days they share (11 Nov to 1 Dec: 10 clicks, 6,714 impressions, position
+45.6 in both), so the files are consistent. Average position was already 40.2 in the week of 18 to 24 Nov,
+before the audit changes, so the improvement cannot be credited to them.
+
+Ten of the 16 clicks went to the home page (27 impressions, position 11.1), which is mostly people
+searching for the brand name. Page 1 positions are rare: the pages with the most impressions are still
+at position 38 to 67.
+
+Not in this export, so not comparable: "is pdf online safe?", "how to write an invoice", "compress pdf
+for email" and "how to combine pdf files" (the export stops at 1,000 queries). The three new posts and the
+guide hubs have no impressions yet.
+
+Next check: export the last 28 days again on 8 Jan 2027 (it will then contain 30 days after the changes).
