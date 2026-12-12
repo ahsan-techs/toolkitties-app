@@ -7,7 +7,6 @@ import BackgroundShapes from "@/components/BackgroundShapes";
 import PostBody from "@/components/blog/PostBody";
 import PostCard from "@/components/blog/PostCard";
 import ToolCta from "@/components/blog/ToolCta";
-import EthicalAd from "@/components/EthicalAd";
 import ShareBar from "@/components/blog/ShareBar";
 import { allPosts, findPost, readingMinutes, relatedPosts } from "@/lib/blog";
 
@@ -62,7 +61,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       datePublished: post.published,
       dateModified: post.updated,
       mainEntityOfPage: url,
-      author: { "@type": "Organization", name: "Toolkitties", url: BASE },
+      author: { "@type": "Person", "@id": `${BASE}/about#ahsan-ali`, name: "Ahsan Ali", url: `${BASE}/about` },
       publisher: { "@type": "Organization", name: "Toolkitties", url: BASE },
     },
     {
@@ -117,7 +116,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             <h1 className="mt-4 font-display text-3xl font-bold leading-tight text-ink md:text-5xl">{post.title}</h1>
             <p className="mt-4 text-base text-slate md:text-lg">{post.description}</p>
             <p className="bl-byline">
-              <span>By <Link href="/about" className="hover:text-moss hover:underline">the Toolkitties team</Link></span>
+              <span>By <Link href="/about" rel="author" className="hover:text-moss hover:underline">Ahsan Ali</Link></span>
               <span aria-hidden="true">·</span>
               <span>Updated <time dateTime={post.updated}>{fmt(post.updated)}</time></span>
               <span aria-hidden="true">·</span>
@@ -170,7 +169,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 </div>
               </section>
 
-              <EthicalAd />
               <ToolCta toolSlug={post.tool} />
               <ShareBar url={url} title={post.title} />
             </article>

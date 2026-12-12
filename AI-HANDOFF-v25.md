@@ -6,7 +6,7 @@ Read this first. It describes the live site, the code layout, what was added aft
 - **toolkitties.com**: a free website of 61 online tools (PDF, images, text, developer, business). Everything runs in the visitor's browser. Files are not uploaded.
 - Owner runs it alone and writes in **Roman Urdu** (Urdu in English letters). Reply in the same style, short and practical. Code, comments and site text stay in English.
 - No business model yet: no paid plans, no ads, no analytics, no cookies.
-- Contact email (set in `lib/site-config.ts`): ahsanaliclaude@gmail.com
+- Contact: the /contact page (no public email address)
 
 ## 2. Tech stack
 Next.js 14.2 (App Router), React 18, TypeScript, Tailwind CSS 3, framer-motion (hero and reveals only), pdf-lib, pdf.js (from `public/pdfjs`), qrcode, heic2any. No server code or database. Deployed on Vercel from a local folder with `vercel` (preview) and `vercel --prod`. GitHub repo: ahsan-techs/toolkitties-app. No secrets or `.env` files.

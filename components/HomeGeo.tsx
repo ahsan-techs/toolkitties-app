@@ -41,16 +41,20 @@ export function HomeSchema() {
     {
       "@context": "https://schema.org",
       "@type": "Organization",
+      "@id": "https://toolkitties.com/#organization",
       name: "Toolkitties",
       url: "https://toolkitties.com",
       logo: "https://toolkitties.com/icon",
+      founder: { "@type": "Person", "@id": "https://toolkitties.com/about#ahsan-ali", name: "Ahsan Ali", url: "https://toolkitties.com/about" },
       description: "Free browser-based file, image, PDF and text tools that run entirely on the user's device.",
     },
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
+      "@id": "https://toolkitties.com/#website",
       name: "Toolkitties",
       url: "https://toolkitties.com",
+      publisher: { "@id": "https://toolkitties.com/#organization" },
       inLanguage: ["en", "es", "pt", "de", "fr", "hi", "id", "ja", "ar"],
     },
     {

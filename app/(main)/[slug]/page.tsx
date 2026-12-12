@@ -9,7 +9,6 @@ import ToolsSidebar from "@/components/ToolsSidebar";
 import MobileToolsDrawer from "@/components/MobileToolsDrawer";
 import MiniTool from "@/components/tools/MiniTool";
 import PrivacyBadge from "@/components/PrivacyBadge";
-import EthicalAd from "@/components/EthicalAd";
 import { MINI_TOOL_SLUGS } from "@/components/tools/registry";
 import { allTools, findTool, toolGroups } from "@/lib/tools-data";
 import { toolVariants, findVariant, variantsForTool } from "@/lib/tool-variants";
@@ -203,7 +202,7 @@ export default function ToolPage({ params, searchParams }: { params: { slug: str
             <p className="mt-3 text-base text-slate">{displayDescription}</p>
           </div>
 
-          {/* Direct answer: a short, quotable definition placed at the very top of the page for search and AI answer engines (ChatGPT, Perplexity, AI Overviews) to quote. */}
+          {/* Direct answer: a short, quotable definition placed at the very top of the page for search and AI answer engines (AI answer engines) to quote. */}
           <section className="mx-auto mt-5 max-w-2xl rounded-2xl border border-ink/[0.06] bg-sand/30 p-4 text-left">
             <p className="text-sm leading-6 text-ink/85">
               <span className="font-semibold text-ink">In short: </span>
@@ -241,8 +240,6 @@ export default function ToolPage({ params, searchParams }: { params: { slug: str
               </div>
             )}
           </div>
-
-          {tool.functional && <EthicalAd />}
 
           <section className="mx-auto mt-14 max-w-2xl">
             <h2 className="font-display text-xl font-semibold text-ink">{displayName} at a glance</h2>

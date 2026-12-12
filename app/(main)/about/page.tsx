@@ -3,7 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { allTools } from "@/lib/tools-data";
-import { CONTACT_EMAIL, SITE_URL } from "@/lib/site-config";
+import { SITE_URL } from "@/lib/site-config";
 
 const url = `${SITE_URL}/about`;
 const title = "About Toolkitties: Free, Private Online Tools";
@@ -40,6 +40,7 @@ export default function AboutPage() {
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": `${SITE_URL}/about#ahsan-ali`,
       name: "Ahsan Ali",
       url,
       worksFor: { "@type": "Organization", name: "Toolkitties", url: SITE_URL },
@@ -47,18 +48,11 @@ export default function AboutPage() {
     {
       "@context": "https://schema.org",
       "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
       name: "Toolkitties",
       url: SITE_URL,
-      email: CONTACT_EMAIL,
       logo: `${SITE_URL}/icon`,
-      contactPoint: [
-        {
-          "@type": "ContactPoint",
-          email: CONTACT_EMAIL,
-          contactType: "customer support",
-          url: `${SITE_URL}/contact`,
-        },
-      ],
+      founder: { "@type": "Person", "@id": `${SITE_URL}/about#ahsan-ali`, name: "Ahsan Ali", url },
     },
   ];
 
@@ -124,7 +118,7 @@ export default function AboutPage() {
             Toolkitties is built and maintained by <strong className="font-semibold text-ink">Ahsan Ali</strong>. He wrote the site as one custom-coded web app, so every one of the {count} tools follows the same rule: the work happens in your browser, and your files are not uploaded to a Toolkitties server.
           </p>
           <p className="mt-3 text-base leading-7 text-slate">
-            Claims are checked before they are published. The <Link href="/blog/resize-photo-for-passport-photo-upload" className="bl-link">passport photo guide</Link>, for example, links to the official government page behind every size it quotes. If you find something that is wrong or out of date, email <a href={`mailto:${CONTACT_EMAIL}`} className="bl-link">{CONTACT_EMAIL}</a> and it will be corrected.
+            Claims are checked before they are published. The <Link href="/blog/resize-photo-for-passport-photo-upload" className="bl-link">passport photo guide</Link>, for example, links to the official government page behind every size it quotes. If you find something that is wrong or out of date, say so on the <Link href="/contact" className="bl-link">contact page</Link> and it will be corrected.
           </p>
         </section>
 
@@ -134,8 +128,8 @@ export default function AboutPage() {
             Found a bug, want a new tool, or have a question about privacy? We read every message.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
-            <a href={`mailto:${CONTACT_EMAIL}`} className="rounded-full bg-gold px-6 py-3 text-sm font-semibold text-ink hover:bg-[#d99a3f]">Email us</a>
             <Link href="/contact" className="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-paper hover:bg-white/10">Contact page</Link>
+            <Link href="/how-it-works" className="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-paper hover:bg-white/10">How it works</Link>
             <Link href="/privacy" className="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-paper hover:bg-white/10">Privacy Policy</Link>
             <Link href="/terms" className="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-paper hover:bg-white/10">Terms of Service</Link>
           </div>

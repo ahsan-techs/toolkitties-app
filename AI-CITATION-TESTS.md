@@ -1,13 +1,13 @@
 # AI Citation Test Log
 
-Purpose: periodically check whether AI answer engines (ChatGPT, Perplexity, Google AI Overviews)
+Purpose: periodically check whether AI answer engines (AI chat assistants and Google AI Overviews)
 are citing or recommending Toolkitties for the comparison/long-tail content we've built. This is
 the self-check from the Phase 4 GEO roadmap — run it every few weeks, log the real result below
 (no rounding up), and only act on what it actually shows.
 
 ## How to run it
 
-1. Ask each of the "Test queries" below to ChatGPT (web-browsing/search mode), Perplexity, and a
+1. Ask each of the "Test queries" below to two AI chat assistants with web search, and to a
    Google search (checking for an AI Overview), one at a time, in a fresh/incognito session.
 2. For each engine, note: Cited? (yes/no) — Position (first mentioned / one of several / not
    mentioned) — Exact wording used, if any.
@@ -27,7 +27,7 @@ the self-check from the Phase 4 GEO roadmap — run it every few weeks, log the 
 
 ## Log
 
-### 2026-11-18 — baseline, via web search (no direct ChatGPT/Perplexity access in this session)
+### 2026-11-18 — baseline, via web search (no direct access to AI assistants in this session)
 - `site:toolkitties.com` and `"toolkitties.com"` searches did not surface the site at all — it's
   being outranked by a very large number of near-identical "free browser PDF tools" sites
   (lovable.app, pages.dev, vercel.app clones, plus established players like PDF24, i2PDF,

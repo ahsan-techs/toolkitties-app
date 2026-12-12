@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from "./site-config";
+import { SITE_NAME, SITE_URL } from "./site-config";
 
 export type LegalSection = {
   id: string;
@@ -18,8 +18,8 @@ export const privacySections: LegalSection[] = [
     bullets: [
       "We do not ask you to create an account, and we do not ask for your name, phone number or payment details.",
       "Files you use in our tools are processed in your browser. They are not uploaded to our servers.",
-      "We do not use advertising or analytics tools at the moment, and we do not set tracking cookies.",
-      "If you choose to send us a message, we receive the email address and the text you decide to send.",
+      "We do not show advertising, we do not run analytics or tracking scripts, and we do not set tracking cookies.",
+      "If you send us a message through the contact form, we receive the message and the reply address you type into it, if you choose to give one.",
     ],
   },
   {
@@ -27,7 +27,7 @@ export const privacySections: LegalSection[] = [
     title: "Who we are",
     paragraphs: [
       `${SITE_NAME} (${SITE_URL}) is a free website of everyday file, text, image, developer and calculator tools. In this policy, "we", "us" and "our" mean the operator of ${SITE_NAME}.`,
-      `You can reach us at ${CONTACT_EMAIL} or through the contact page at ${SITE_URL}/contact.`,
+      `You can reach us through the contact page at ${SITE_URL}/contact. The site is built and run by Ahsan Ali.`,
     ],
   },
   {
@@ -37,7 +37,7 @@ export const privacySections: LegalSection[] = [
       "When you drop a PDF, image or document into one of our tools, your browser reads and processes it on your own device. The finished file is created in your browser too, and you download it directly from there.",
       "This means we cannot see your files, we do not keep copies, and we cannot recover them for you. When you close or refresh the page, the files and results in that tab are gone.",
       "The same applies to text you type or paste into text, developer and calculator tools, such as the JSON Formatter, Word Counter or Loan Calculator.",
-      "Some tools load helper files from our own website so they can work, for example the PDF reader files used to show PDF pages. These are code files, not your content.",
+      "Some tools load helper files from our own website so they can work, for example the PDF reader files used to show PDF pages. These are code files, not your content. A few tools also download an engine or a model from an outside service the first time you use them; those are listed under Third-party services below, and the How it works page shows how to check this in your browser.",
     ],
   },
   {
@@ -45,7 +45,7 @@ export const privacySections: LegalSection[] = [
     title: "Information we collect",
     paragraphs: ["We keep the amount of information we handle small. It falls into two groups."],
     bullets: [
-      "Messages you send us. If you write to us or use the feedback form, you send an email from your own email program. We receive your email address and everything you put in the message. Please do not attach private or confidential files.",
+      "Messages you send us. When the contact form is available and you use it, your message and the optional reply address you type are sent to the site owner by email through a delivery service. The site itself does not keep a copy. Please do not put private or confidential details in a message.",
       "Technical information from our hosting provider. Like almost every website, our host records basic information when a page is requested: your IP address, the date and time, the page requested, and details such as your browser type and device. This is used to deliver the site and keep it secure.",
     ],
   },
@@ -60,11 +60,16 @@ export const privacySections: LegalSection[] = [
   {
     id: "third-parties",
     title: "Third-party services",
-    paragraphs: ["The following outside services are involved when you use the site:"],
+    paragraphs: ["The following outside services can be involved when you use the site. Your files and the text you type are not sent to any of them."],
     bullets: [
       "Vercel hosts the website and delivers its pages. It processes technical request information such as IP addresses as part of hosting.",
-      "Google Fonts supplies the fonts used on the site. When a page loads, your browser requests the font files from Google, which means Google can receive your IP address and browser information in the normal way.",
+      "Fonts are served from our own website. Your browser does not contact a font service.",
       "Exchange-rate service. The Invoice Generator asks a public exchange-rate service (open.er-api.com) for current currency rates. That request contains no invoice details and no personal information.",
+      "Text recognition (OCR) tools. The first time you use OCR, your browser downloads the recognition engine and the English language data from the jsDelivr content network (cdn.jsdelivr.net). Your pages are read on your own device and are not uploaded. jsDelivr can see your IP address and browser details when your browser fetches those files.",
+      "Question answering on a PDF. The first time you use it, your browser downloads a small language model from Hugging Face (huggingface.co) and the runtime files from jsDelivr. Your document and your question stay on your device. Those two services can see your IP address and browser details when your browser fetches the files.",
+      "File sharing between two browsers. The share tool connects the two browsers through the free public PeerJS broker (0.peerjs.com) and uses a Google STUN server (stun.l.google.com) to find a route. If no direct route exists, PeerJS relay servers (turn.peerjs.com) can carry the encrypted traffic. The file itself is encrypted by the browsers (WebRTC) and does not pass through a Toolkitties server.",
+      "Lemon Squeezy processes payments if you choose to buy an optional support plan. We never see or store your card details.",
+      "Contact form delivery. When the contact form is available, a transactional email service delivers your message to the site owner. Nothing is sent unless you press send.",
     ],
     closing: [
       "These providers have their own privacy policies. We do not sell your information to anyone.",
@@ -74,8 +79,8 @@ export const privacySections: LegalSection[] = [
     id: "advertising",
     title: "Advertising and analytics",
     paragraphs: [
-      "At the moment the site shows no advertising and runs no analytics or tracking scripts.",
-      "If we add advertising or analytics in the future, we will update this policy before they start. The update will explain what is collected, which companies are involved, and how you can opt out.",
+      "The site does not show advertising and does not run analytics or tracking scripts.",
+      "If that ever changes, this policy will be updated before it does.",
     ],
   },
   {
@@ -99,7 +104,7 @@ export const privacySections: LegalSection[] = [
     id: "retention",
     title: "How long we keep information",
     paragraphs: [
-      "Messages are kept for as long as we need them to answer you and to track down and fix the problem you reported, and then they are deleted. Hosting logs are kept by our hosting provider for the period set out in its own policy.",
+      "A message stays in the site owner's mailbox only for as long as it is needed to answer you and to track down and fix the problem you reported, and is then deleted. The delivery service and the mail provider keep their own records under their own policies. Hosting logs are kept by our hosting provider for the period set out in its own policy.",
       "Files and text you use in our tools are not kept by us at all, because they never reach our servers.",
     ],
   },
@@ -108,7 +113,7 @@ export const privacySections: LegalSection[] = [
     title: "Your rights",
     paragraphs: [
       "Depending on where you live, you may have the right to ask what personal information we hold about you, to have it corrected or deleted, to object to how it is used, and to complain to your local data protection authority.",
-      `To use any of these rights, email us at ${CONTACT_EMAIL}. We will reply as soon as we reasonably can.`,
+      `To use any of these rights, use the contact page at ${SITE_URL}/contact and say which right you want to use. We will reply as soon as we reasonably can.`,
     ],
   },
   {
@@ -119,8 +124,8 @@ export const privacySections: LegalSection[] = [
     ],
     bullets: [
       "We do not sell your personal information, and we do not share it for cross-context behavioural advertising. There is nothing to opt out of, because this never happens in the first place.",
-      "The only personal information we have is what you send us if you email us or use the contact form — your email address and the message itself.",
-      `You can ask us what we hold about you, ask us to delete it, or ask us to correct it, by emailing ${CONTACT_EMAIL}. We will not treat you differently for exercising these rights.`,
+      "The only personal information we have is what you send us through the contact form: the message itself and the reply address, if you type one.",
+      `You can ask us what we hold about you, ask us to delete it, or ask us to correct it, through the contact page at ${SITE_URL}/contact. We will not treat you differently for exercising these rights.`,
     ],
   },
   {
@@ -156,7 +161,7 @@ export const privacySections: LegalSection[] = [
     id: "contact",
     title: "Contact us",
     paragraphs: [
-      `Questions about this policy? Email ${CONTACT_EMAIL} or use the contact page at ${SITE_URL}/contact.`,
+      `Questions about this policy? Use the contact page at ${SITE_URL}/contact.`,
     ],
   },
 ];
@@ -270,7 +275,7 @@ export const termsSections: LegalSection[] = [
   {
     id: "contact",
     title: "Contact us",
-    paragraphs: [`Questions about these terms? Email ${CONTACT_EMAIL} or use ${SITE_URL}/contact.`],
+    paragraphs: [`Questions about these terms? Use ${SITE_URL}/contact.`],
   },
 ];
 
@@ -306,7 +311,7 @@ export const accessibilitySections: LegalSection[] = [
     id: "feedback",
     title: "Tell us what's not working",
     paragraphs: [
-      `If you hit a barrier anywhere on Toolkitties — a tool that doesn't work with your screen reader, a control you can't reach by keyboard, low contrast somewhere we missed — we want to know. Email ${CONTACT_EMAIL} with the page and what happened, and we'll look into it.`,
+      `If you hit a barrier anywhere on Toolkitties — a tool that doesn't work with your screen reader, a control you can't reach by keyboard, low contrast somewhere we missed — we want to know. Use the contact page at ${SITE_URL}/contact with the page and what happened, and we'll look into it.`,
     ],
   },
 ];
@@ -323,21 +328,21 @@ export const refundSections: LegalSection[] = [
     id: "cancel",
     title: "Cancelling",
     paragraphs: [
-      `You can cancel your support subscription at any time through the receipt/confirmation email Lemon Squeezy sends when you sign up, which includes a link to manage or cancel your subscription — no need to email us, though you’re welcome to if you’d rather. Cancelling stops future charges; it doesn’t retroactively refund what’s already been billed.`,
+      `You can cancel your support subscription at any time through the receipt/confirmation email Lemon Squeezy sends when you sign up, which includes a link to manage or cancel your subscription — no need to contact us, though you’re welcome to if you’d rather. Cancelling stops future charges; it doesn’t retroactively refund what’s already been billed.`,
     ],
   },
   {
     id: "refunds",
     title: "Refunds",
     paragraphs: [
-      `If you were charged by mistake — a duplicate charge, a charge after you’d already cancelled, or anything that looks like an error — email ${CONTACT_EMAIL} with the email address or order number from your Lemon Squeezy receipt, and we’ll sort it out. Because supporting the project doesn’t unlock any paid feature to begin with, we don’t operate a “didn’t like the product” refund window the way a typical SaaS does; we handle these case by case and we’re not going to be difficult about an honest mistake.`,
+      `If you were charged by mistake — a duplicate charge, a charge after you’d already cancelled, or anything that looks like an error — use the contact page at ${SITE_URL}/contact with the email address or order number from your Lemon Squeezy receipt, and we’ll sort it out. Because supporting the project doesn’t unlock any paid feature to begin with, we don’t operate a “didn’t like the product” refund window the way a typical SaaS does; we handle these case by case and we’re not going to be difficult about an honest mistake.`,
     ],
   },
   {
     id: "billing",
     title: "Who handles billing",
     paragraphs: [
-      `Payments are processed by Lemon Squeezy, our merchant of record, who handles the actual charge, your card details, and tax. Toolkitties never sees or stores your card number. For anything billing-specific — updating a card, a question about a specific charge on your statement — the Lemon Squeezy receipt email is usually the fastest route; for anything else, ${CONTACT_EMAIL} reaches us directly.`,
+      `Payments are processed by Lemon Squeezy, our merchant of record, who handles the actual charge, your card details, and tax. Toolkitties never sees or stores your card number. For anything billing-specific — updating a card, a question about a specific charge on your statement — the Lemon Squeezy receipt email is usually the fastest route; for anything else, use the contact page at ${SITE_URL}/contact.`,
     ],
   },
 ];

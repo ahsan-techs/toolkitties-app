@@ -234,7 +234,7 @@ export const phase4Guides: Post[] = [
       },
     ],
     faqs: [
-      { q: "Does this send my document to OpenAI, Google or any other AI company?", a: "No. The question-answering model runs inside your browser using Transformers.js — there's no API call to an external AI service, and nothing about your document is sent anywhere." },
+      { q: "Does this send my document to an AI company?", a: "No. The question-answering model runs inside your browser using Transformers.js — there's no API call to an external AI service, and nothing about your document is sent anywhere." },
       { q: "Why does the first question take longer than the rest?", a: "The AI model (around 65MB) downloads the first time you ask a question, then your browser caches it, so later questions in the same browser are much faster." },
     ],
     related: ["pdf-tools-without-uploading-your-file", "how-to-extract-text-from-scanned-pdf", "pdf-to-word-formatting-and-what-to-do-instead"],
@@ -275,7 +275,7 @@ export const phase4Guides: Post[] = [
     ],
     faqs: [
       { q: "Can I use this offline, on a flight or without wifi?", a: "Once the model has downloaded once on a working connection, yes — summarizing and asking questions both work offline after that." },
-      { q: "Is a local model ever going to be as good as ChatGPT for this?", a: "Not for open-ended tasks — it's built to be small and fast enough to run in a browser tab, which is a very different design goal from a large cloud model. For direct fact-finding in a document you're looking at, the gap matters less." },
+      { q: "Is a local model ever going to be as good as a large cloud model for this?", a: "Not for open-ended tasks — it's built to be small and fast enough to run in a browser tab, which is a very different design goal from a large cloud model. For direct fact-finding in a document you're looking at, the gap matters less." },
     ],
     related: ["how-to-summarize-a-pdf-free-privately", "pdf-tools-without-uploading-your-file", "are-online-pdf-tools-safe"],
   },

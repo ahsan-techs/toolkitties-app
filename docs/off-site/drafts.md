@@ -3,8 +3,7 @@
 Facts used below were checked against the repository on 2026-11-22: 67 working tools; the PDF and
 image tools process files in the browser; no signup; free. The invoice PDF carries a small
 "Created free with Toolkitties.com" footer line, so no draft claims "no watermark" for everything.
-The site contains EthicalAds code that was switched off when checked in December 2026, and ads
-could be turned on later, so no draft says "ad-free". Nothing below includes ratings,
+The site shows no advertising and runs no analytics (the ad code was removed on 11 December 2026). Nothing below includes ratings,
 user counts or rankings.
 
 ## AlternativeTo (one entry for the whole site)

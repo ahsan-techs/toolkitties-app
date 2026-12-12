@@ -109,7 +109,7 @@ export default function Footer() {
       </div>
 
       <div className="container-content mt-6 flex flex-col items-center justify-between gap-3 border-t border-ink/10 pt-6 text-xs text-slate md:flex-row">
-        <p>© {new Date().getFullYear()} Toolkitties. All files are processed locally in your browser.</p>
+        <p>© {new Date().getFullYear()} Toolkitties. Built by <Link href="/about" className="font-medium text-ink hover:text-moss">Ahsan Ali</Link>. All files are processed locally in your browser.</p>
         <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-5 gap-y-2">
           <Link href="/#free" className="hover:text-moss">Free forever</Link>
           <Link href="/#support" className="hover:text-moss">Support us</Link>
@@ -118,6 +118,7 @@ export default function Footer() {
           <Link href="/blog" className="hover:text-moss">Guides</Link>
           <Link href="/about" className="hover:text-moss">About</Link>
           <Link href="/accessibility" className="hover:text-moss">Accessibility</Link>
+          <Link href="/how-it-works" className="hover:text-moss">How it works</Link>
           <Link href="/privacy" className="hover:text-moss">Privacy Policy</Link>
           <Link href="/terms" className="hover:text-moss">Terms of Service</Link>
           <Link href="/refund" className="hover:text-moss">Refund Policy</Link>

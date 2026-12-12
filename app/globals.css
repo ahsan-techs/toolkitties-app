@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  --font-display: "Fraunces", serif;
-  --font-body: "Inter", sans-serif;
+  --font-display: "Fraunces Variable", "Fraunces", serif;
+  --font-body: "Inter Variable", "Inter", sans-serif;
 
   /* Named design-token layer (bg-canvas / bg-card / border-subtle / text-primary /
      text-secondary / accent-action). These are NOT new colors — the site already has

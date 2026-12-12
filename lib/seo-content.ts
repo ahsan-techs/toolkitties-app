@@ -230,7 +230,7 @@ export function fitVariantDescription(description: string): string {
 }
 
 // ---------------------------------------------------------------------------
-// Answer-first content for search engines and AI answer engines (ChatGPT, Perplexity, Gemini, Claude).
+// Answer-first content for search engines and AI answer engines.
 // Every sentence here is true for every tool: it is free, needs no account, and runs in the browser.
 // ---------------------------------------------------------------------------
 
