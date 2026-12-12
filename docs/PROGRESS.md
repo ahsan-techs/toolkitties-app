@@ -29,10 +29,15 @@ JSON-LD parse and field checks on 619 pages, email scan, product-name scan and f
 contact API behaviour (honeypot, timing, validation, origin, injection attempt, rate limit, delivery payload).
 There is no lint configuration in the repository, so no lint gate exists.
 
+## Stage 2: triage of posts under 300 words (started 2026-12-11)
+- Done: `docs/content-triage.md` lists all 47 posts under 300 words with data and a decision. 23 have search impressions (priority 1), 10 have matching query demand (priority 2), 14 have neither yet (priority 3). No page is proposed for deletion, redirect or noindex.
+- Next: upgrade the posts in priority order, one per commit, to 1,500+ words with tested data. Upgrades done so far: none.
+
 ## Posts done in this phase
 None yet.
 
 ## Pending
-- Stage 2: triage of posts under 300 words.
+- Stage 2: upgrade the 47 posts in priority order (first: how-to-write-a-quotation-or-estimate).
+- Decision wanted: the two overlapping image posts listed at the end of docs/content-triage.md.
 - Needed from the owner: About details, profile links, a realistic response time, and the delivery service for the form.
 - Note: the git history still contains the previous commit address; history was not rewritten.
