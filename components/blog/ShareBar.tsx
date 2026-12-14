@@ -9,7 +9,6 @@ export default function ShareBar({ url, title }: { url: string; title: string })
     { label: "X", href: `https://twitter.com/intent/tweet?text=${t}&url=${u}` },
     { label: "LinkedIn", href: `https://www.linkedin.com/sharing/share-offsite/?url=${u}` },
     { label: "Facebook", href: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
-    { label: "Email", href: `mailto:?subject=${t}&body=${u}` },
   ];
   return (
     <div className="bl-share" role="group" aria-label="Share this guide">

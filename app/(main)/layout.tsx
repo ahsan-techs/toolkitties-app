@@ -19,21 +19,21 @@ import ThemeScript from "@/components/ThemeScript";
 // pass-through with no <html>/<body> of its own, so this is the one place
 // that owns the document shell for every /(main) route.
 export const metadata: Metadata = {
-  title: "Toolkitties — 67+ Free Online Tools, No Signup Required",
+  title: "Toolkitties — 67 Free Online Tools, No Signup Required",
   description:
     "Compress, convert, and clean up PDFs, images, and text — free, private, and instant. Every tool runs in your browser. No signup, no login.",
   metadataBase: new URL("https://toolkitties.com"),
   openGraph: {
-    title: "Toolkitties — 67+ Free Online Tools",
+    title: "Toolkitties — 67 Free Online Tools",
     description: "Every tool runs locally in your browser. No signup. No login. Start instantly.",
     url: "https://toolkitties.com",
     siteName: "Toolkitties",
     type: "website",
-    images: [{ url: "/og/home.png", width: 1200, height: 630, alt: "Toolkitties: 67+ free online tools" }],
+    images: [{ url: "/og/home.png", width: 1200, height: 630, alt: "Toolkitties: 67 free online tools" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Toolkitties — 67+ Free Online Tools",
+    title: "Toolkitties — 67 Free Online Tools",
     description: "Every tool runs locally in your browser. No signup. No login.",
     images: ["/og/home.png"],
   },

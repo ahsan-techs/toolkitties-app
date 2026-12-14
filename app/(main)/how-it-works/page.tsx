@@ -33,8 +33,7 @@ const contacts = [
   ["jsDelivr content network (cdn.jsdelivr.net)", "First use of the OCR tools and of PDF question answering", "Your IP address and browser details, while your browser downloads engine and language files", "No"],
   ["Hugging Face (huggingface.co)", "First use of PDF question answering", "Your IP address and browser details, while your browser downloads a small language model", "No"],
   ["PeerJS broker (0.peerjs.com), a Google STUN server (stun.l.google.com) and PeerJS relays (turn.peerjs.com)", "The file-sharing tool, to connect two browsers", "Connection details. The relays only carry traffic that the browsers have already encrypted", "No, the file is encrypted by the browsers (WebRTC)"],
-  ["Lemon Squeezy", "Only if you click a support-plan link and leave the site", "Whatever you enter on their checkout page", "No"],
-  ["Email delivery service", "Only when the contact form is available and you press send", "Your message and the reply address you chose to type", "No"],
+  ["Social networks (TikTok, Instagram, X, YouTube)", "Only if you click one of the profile links on the Contact page or in the footer", "The visit, as with any link you follow", "No"],
 ];
 
 export default function HowItWorksPage() {

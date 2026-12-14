@@ -19,7 +19,7 @@ export const privacySections: LegalSection[] = [
       "We do not ask you to create an account, and we do not ask for your name, phone number or payment details.",
       "Files you use in our tools are processed in your browser. They are not uploaded to our servers.",
       "We do not show advertising, we do not run analytics or tracking scripts, and we do not set tracking cookies.",
-      "If you send us a message through the contact form, we receive the message and the reply address you type into it, if you choose to give one.",
+      "The site has no accounts, no payments and no contact form. If you message the owner on a social network, that network delivers and keeps the message under its own rules.",
     ],
   },
   {
@@ -45,7 +45,7 @@ export const privacySections: LegalSection[] = [
     title: "Information we collect",
     paragraphs: ["We keep the amount of information we handle small. It falls into two groups."],
     bullets: [
-      "Messages you send us. When the contact form is available and you use it, your message and the optional reply address you type are sent to the site owner by email through a delivery service. The site itself does not keep a copy. Please do not put private or confidential details in a message.",
+      "Messages you send the owner elsewhere. The site has no contact form. If you message the owner on a social network (see the Contact page), that service delivers and stores the message under its own policy, and the owner can read it there. Please do not send private or confidential details.",
       "Technical information from our hosting provider. Like almost every website, our host records basic information when a page is requested: your IP address, the date and time, the page requested, and details such as your browser type and device. This is used to deliver the site and keep it secure.",
     ],
   },
@@ -54,7 +54,7 @@ export const privacySections: LegalSection[] = [
     title: "Cookies and local storage",
     paragraphs: [
       "We do not use cookies to track you or to build a profile about you.",
-      "A few tools save small preferences in your browser's local storage so the page looks the way you left it, for example whether the side menu is open or which colour theme the Invoice Generator uses. This information stays on your device. We do not receive it, and you can remove it at any time by clearing your browser's site data.",
+      "Some tools save small items in your browser's local storage so the page works the way you left it: whether the side menu is open, your colour theme, a rating you gave a tool, the business name and details you type into the Invoice Generator, and the \"prepared by\" name in the Proposal Generator. This stays on your device. We do not receive it, and you can remove it at any time by clearing your browser's site data. The site also keeps copies of its own page and code files in your browser (a service worker cache) so it loads faster; these are files of this site, not your documents.",
     ],
   },
   {
@@ -68,8 +68,7 @@ export const privacySections: LegalSection[] = [
       "Text recognition (OCR) tools. The first time you use OCR, your browser downloads the recognition engine and the English language data from the jsDelivr content network (cdn.jsdelivr.net). Your pages are read on your own device and are not uploaded. jsDelivr can see your IP address and browser details when your browser fetches those files.",
       "Question answering on a PDF. The first time you use it, your browser downloads a small language model from Hugging Face (huggingface.co) and the runtime files from jsDelivr. Your document and your question stay on your device. Those two services can see your IP address and browser details when your browser fetches the files.",
       "File sharing between two browsers. The share tool connects the two browsers through the free public PeerJS broker (0.peerjs.com) and uses a Google STUN server (stun.l.google.com) to find a route. If no direct route exists, PeerJS relay servers (turn.peerjs.com) can carry the encrypted traffic. The file itself is encrypted by the browsers (WebRTC) and does not pass through a Toolkitties server.",
-      "Lemon Squeezy processes payments if you choose to buy an optional support plan. We never see or store your card details.",
-      "Contact form delivery. When the contact form is available, a transactional email service delivers your message to the site owner. Nothing is sent unless you press send.",
+      "Social networks. The Contact page and the footer link to the owner's TikTok, Instagram, X and YouTube profiles. These are ordinary links: the service learns about your visit only if you click one.",
     ],
     closing: [
       "These providers have their own privacy policies. We do not sell your information to anyone.",
@@ -104,7 +103,7 @@ export const privacySections: LegalSection[] = [
     id: "retention",
     title: "How long we keep information",
     paragraphs: [
-      "A message stays in the site owner's mailbox only for as long as it is needed to answer you and to track down and fix the problem you reported, and is then deleted. The delivery service and the mail provider keep their own records under their own policies. Hosting logs are kept by our hosting provider for the period set out in its own policy.",
+      "The site itself keeps no personal information, because it has no forms, accounts or payments. Hosting logs are kept by our hosting provider for the period set out in its own policy. Messages you send the owner on a social network are kept by that service under its own policy.",
       "Files and text you use in our tools are not kept by us at all, because they never reach our servers.",
     ],
   },
@@ -124,7 +123,7 @@ export const privacySections: LegalSection[] = [
     ],
     bullets: [
       "We do not sell your personal information, and we do not share it for cross-context behavioural advertising. There is nothing to opt out of, because this never happens in the first place.",
-      "The only personal information we have is what you send us through the contact form: the message itself and the reply address, if you type one.",
+      "The site stores no personal information you give it, because it has no forms, accounts or payments. Messages sent to the owner on a social network are handled by that service.",
       `You can ask us what we hold about you, ask us to delete it, or ask us to correct it, through the contact page at ${SITE_URL}/contact. We will not treat you differently for exercising these rights.`,
     ],
   },
@@ -304,7 +303,7 @@ export const accessibilitySections: LegalSection[] = [
     id: "known-gaps",
     title: "Where we fall short",
     paragraphs: [
-      "This is an honest account, not a certificate: some of the 66+ tools involve genuinely visual tasks — cropping an image, drawing a signature, reordering PDF pages by dragging — where a fully equivalent screen-reader workflow is harder to build and we haven't finished that work everywhere. We'd rather say that plainly than claim full compliance we haven't verified tool by tool.",
+      "This is an honest account, not a certificate: some of the 67 tools involve genuinely visual tasks — cropping an image, drawing a signature, reordering PDF pages by dragging — where a fully equivalent screen-reader workflow is harder to build and we haven't finished that work everywhere. We'd rather say that plainly than claim full compliance we haven't verified tool by tool.",
     ],
   },
   {
@@ -312,37 +311,6 @@ export const accessibilitySections: LegalSection[] = [
     title: "Tell us what's not working",
     paragraphs: [
       `If you hit a barrier anywhere on Toolkitties — a tool that doesn't work with your screen reader, a control you can't reach by keyboard, low contrast somewhere we missed — we want to know. Use the contact page at ${SITE_URL}/contact with the page and what happened, and we'll look into it.`,
-    ],
-  },
-];
-
-export const refundSections: LegalSection[] = [
-  {
-    id: "overview",
-    title: "The short version",
-    paragraphs: [
-      "Every tool on Toolkitties is free, for everyone, whether or not you ever pay anything — paying doesn’t unlock anything the free tools don’t already have. The Support plans are a voluntary monthly contribution toward hosting costs. Because of that, this policy is simpler than a typical refund policy for a paid product: you’re not buying a feature, you’re choosing to keep sending us a small amount each month, and you can stop whenever you like.",
-    ],
-  },
-  {
-    id: "cancel",
-    title: "Cancelling",
-    paragraphs: [
-      `You can cancel your support subscription at any time through the receipt/confirmation email Lemon Squeezy sends when you sign up, which includes a link to manage or cancel your subscription — no need to contact us, though you’re welcome to if you’d rather. Cancelling stops future charges; it doesn’t retroactively refund what’s already been billed.`,
-    ],
-  },
-  {
-    id: "refunds",
-    title: "Refunds",
-    paragraphs: [
-      `If you were charged by mistake — a duplicate charge, a charge after you’d already cancelled, or anything that looks like an error — use the contact page at ${SITE_URL}/contact with the email address or order number from your Lemon Squeezy receipt, and we’ll sort it out. Because supporting the project doesn’t unlock any paid feature to begin with, we don’t operate a “didn’t like the product” refund window the way a typical SaaS does; we handle these case by case and we’re not going to be difficult about an honest mistake.`,
-    ],
-  },
-  {
-    id: "billing",
-    title: "Who handles billing",
-    paragraphs: [
-      `Payments are processed by Lemon Squeezy, our merchant of record, who handles the actual charge, your card details, and tax. Toolkitties never sees or stores your card number. For anything billing-specific — updating a card, a question about a specific charge on your statement — the Lemon Squeezy receipt email is usually the fastest route; for anything else, use the contact page at ${SITE_URL}/contact.`,
     ],
   },
 ];

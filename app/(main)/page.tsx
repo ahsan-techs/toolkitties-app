@@ -8,7 +8,6 @@ import ScrollFeatureRows from "@/components/ScrollFeatureRows";
 import ScaleTracker from "@/components/ScaleTracker";
 import HomeDeviceSection from "@/components/HomeDeviceSection";
 import FeatureCards3D from "@/components/FeatureCards3D";
-import PricingSection from "@/components/PricingSection";
 import FeedbackCta from "@/components/FeedbackCta";
 import Footer from "@/components/Footer";
 import HomeGeo, { HomeSchema } from "@/components/HomeGeo";
@@ -47,7 +46,6 @@ export default function Home() {
           </Reveal>
           <HomeDeviceSection />
           <FeatureCards3D />
-          <PricingSection />
           <FeedbackCta />
           <HomeGeo />
           <WhyChoose />

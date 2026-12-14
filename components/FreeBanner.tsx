@@ -14,8 +14,7 @@ export default function FreeBanner() {
               Every tool here is free. Forever.
             </h2>
             <p className="mt-3 text-sm text-paper/80 md:text-base">
-              No trial, no card details needed, nothing gated behind payment. Open a tool and use it — if you’d like to{" "}
-              <a href="#support" className="underline hover:no-underline">support the project</a>, that’s entirely optional.
+              No trial, no card details needed, nothing gated behind payment. Open a tool and use it.
             </p>
             <a
               href="#tools"

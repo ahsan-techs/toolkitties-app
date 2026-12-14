@@ -1,4 +1,5 @@
 import Reveal from "@/components/motion/Reveal";
+import { SOCIAL_URLS } from "@/lib/site-config";
 
 // Homepage content aimed at both search engines and AI answer engines:
 // a plain-language privacy explanation, a FAQ that answers the questions
@@ -8,7 +9,7 @@ import Reveal from "@/components/motion/Reveal";
 const faqs = [
   {
     q: "Is Toolkitties really free?",
-    a: "Yes. Every tool on Toolkitties is 100% free to use, with no account and no daily limit. There’s an optional way to support the project financially, but nothing on the site is gated behind payment.",
+    a: "Yes. Every tool on Toolkitties is free to use, with no account and no daily limit. The site has no paid plans.",
   },
   {
     q: "Do my files get uploaded to a server?",
@@ -32,7 +33,7 @@ const faqs = [
   },
   {
     q: "Are there any hidden charges or subscriptions?",
-    a: "No hidden charges. Every tool is free to use and never asks for card details. There is an optional monthly support subscription for people who want to help cover hosting costs, but it’s entirely voluntary and doesn’t unlock anything the free tools don’t already have.",
+    a: "No. Every tool is free to use, nothing asks for card details, and the site has no paid plans or subscriptions.",
   },
 ];
 
@@ -46,6 +47,7 @@ export function HomeSchema() {
       url: "https://toolkitties.com",
       logo: "https://toolkitties.com/icon",
       founder: { "@type": "Person", "@id": "https://toolkitties.com/about#ahsan-ali", name: "Ahsan Ali", url: "https://toolkitties.com/about" },
+      sameAs: SOCIAL_URLS,
       description: "Free browser-based file, image, PDF and text tools that run entirely on the user's device.",
     },
     {

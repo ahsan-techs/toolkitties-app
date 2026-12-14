@@ -184,59 +184,56 @@ export const phase4Batch3: Post[] = [
   },
   {
     slug: "how-to-rotate-or-flip-an-image",
-    title: "How to Rotate or Flip a Sideways Photo",
+    title: "How to Rotate or Flip a Photo (Fix Sideways and Mirrored Images)",
     seoTitle: "Rotate or Flip an Image Online, Free | Toolkitties",
     description: "Fix a sideways or upside-down photo, or mirror it, in one click. Free, no signup, and the photo stays in your browser.",
     tool: "rotate-image",
     category: "Images",
     emoji: "🔄",
     published: "2026-10-26",
-    updated: "2026-10-26",
+    updated: "2026-12-11",
     takeaways: [
-      "Rotate Image straightens a sideways or upside-down photo, or rotates it to any angle you need.",
-      "Common after scanning a document the wrong way up, or importing a phone photo that displays rotated.",
-      "The rotated image downloads instantly — no quality loss from the rotation itself.",
+      "Rotate Image straightens a sideways or upside-down photo, or turns it by any angle you need.",
+      "Flip Image mirrors a photo horizontally or vertically, and can also convert it to black and white.",
+      "A 90, 180 or 270 degree rotation and a flip do not lose quality in themselves. Rotating by another angle resamples the image.",
     ],
     sections: [
       {
-        id: "steps",
+        id: "answer",
+        heading: "How do I rotate or flip a photo?",
+        blocks: [
+          "Open Rotate Image to turn a sideways or upside-down photo by 90, 180 or 270 degrees or any custom angle, or open Flip Image to mirror it horizontally or vertically. Add your photo, choose the change and download the result. Rotating and flipping are different: rotating turns the picture, flipping mirrors it.",
+        ],
+      },
+      {
+        id: "rotate",
         heading: "Rotating a photo",
-        blocks: ["Open [Rotate Image](/rotate-image), drop in your photo, choose the rotation (90°, 180°, or a custom angle), and download the corrected version. For mirroring instead of rotating, see [Flip Image](/flip-image)."],
+        blocks: [
+          "Open [Rotate Image](/rotate-image), drop in your photo, choose the rotation (90 degrees, 180 degrees, or a custom angle), and download the corrected version. This is common after scanning a document the wrong way up, or importing a phone photo that displays rotated.",
+        ],
       },
-    ],
-    faqs: [
-      { q: "Why does my phone photo show up sideways in the first place?", a: "Phones often save a photo's actual pixel data in one orientation and store the 'correct' rotation as metadata — some apps and websites don't read that metadata, so the photo displays sideways even though the file itself says otherwise." },
-      { q: "Does rotating reduce image quality?", a: "No — a 90°/180°/270° rotation just rearranges pixels without any loss. Rotating to an arbitrary angle (like 15°) does involve some quality trade-off, since the image has to be resampled." },
-    ],
-    related: ["how-to-flip-or-mirror-an-image", "how-to-resize-a-photo"],
-  },
-  {
-    slug: "how-to-flip-or-mirror-an-image",
-    title: "How to Mirror (Flip) a Photo",
-    seoTitle: "Flip / Mirror an Image Online, Free | Toolkitties",
-    description: "Flip a photo horizontally or vertically, and optionally convert it to black and white.",
-    tool: "flip-image",
-    category: "Images",
-    emoji: "🪞",
-    published: "2026-10-26",
-    updated: "2026-10-26",
-    takeaways: [
-      "Flip Image mirrors a photo horizontally or vertically — different from rotating, which turns the image rather than mirroring it.",
-      "Also includes a black-and-white conversion option.",
-      "Common for correcting a selfie's mirrored text, or for a design that needs a mirrored version of the same image.",
-    ],
-    sections: [
       {
-        id: "steps",
-        heading: "Flipping a photo",
-        blocks: ["Open [Flip Image](/flip-image), drop in your photo, choose horizontal or vertical flip (and black-and-white if you want it), and download."],
+        id: "flip",
+        heading: "Flipping or mirroring a photo",
+        blocks: [
+          "Open [Flip Image](/flip-image), drop in your photo, choose a horizontal or vertical flip (and black and white if you want it), and download. This is useful for correcting a selfie with mirrored text, or for a design that needs a mirrored copy of the same image.",
+        ],
+      },
+      {
+        id: "difference",
+        heading: "What is the difference between flip and rotate?",
+        blocks: [
+          "Rotating turns the whole image around a point, while flipping mirrors it across an axis. A rotated R still reads as an R turned sideways, and a flipped R reads backwards. Use [Rotate Image](/rotate-image) for the first and [Flip Image](/flip-image) for the second.",
+        ],
       },
     ],
     faqs: [
-      { q: "Why would text look backwards in a selfie?", a: "Front-facing phone cameras often show a mirrored preview, so if the final saved photo isn't flipped back, any text in frame (on a shirt, a sign) reads backwards — this tool fixes that in one click." },
-      { q: "What's the difference between flip and rotate?", a: "Rotating turns the whole image around a point; flipping mirrors it across an axis — a rotated 'R' still reads as an R turned sideways, a flipped 'R' reads backwards. Use [Rotate Image](/rotate-image) if you need the first instead." },
+      { q: "Why does my phone photo show up sideways in the first place?", a: "Phones often save a photo's actual pixel data in one orientation and store the correct rotation as metadata. Some apps and websites do not read that metadata, so the photo displays sideways even though the file itself says otherwise." },
+      { q: "Does rotating reduce image quality?", a: "No, a 90, 180 or 270 degree rotation just rearranges pixels without any loss. Rotating to an arbitrary angle, such as 15 degrees, involves some quality trade-off, because the image has to be resampled." },
+      { q: "Why would text look backwards in a selfie?", a: "Front-facing phone cameras often show a mirrored preview, so if the saved photo is not flipped back, any text in the frame, such as on a shirt or a sign, reads backwards. A horizontal flip fixes that." },
+      { q: "Can I turn a color photo black and white while flipping it?", a: "Yes. Flip Image has a black and white option you can switch on while you flip." },
     ],
-    related: ["how-to-rotate-or-flip-an-image"],
+    related: ["how-to-resize-a-photo", "how-to-crop-a-photo-online"],
   },
   {
     slug: "how-to-convert-an-image-to-base64",
@@ -423,7 +420,7 @@ export const phase4Batch3: Post[] = [
     updated: "2026-10-26",
     takeaways: [
       "Markdown Renderer shows a live, formatted preview of Markdown text as you type it.",
-      "Useful for checking a README, a GitHub comment, or any Markdown-based content before publishing it somewhere that doesn't offer a live preview itself.",
+      "Useful for checking a README, a forum comment, or any Markdown-based content before publishing it somewhere that doesn't offer a live preview itself.",
       "Supports the common Markdown syntax — headings, lists, bold/italic, links, code blocks.",
     ],
     sections: [
@@ -434,7 +431,7 @@ export const phase4Batch3: Post[] = [
       },
     ],
     faqs: [
-      { q: "Will it render exactly the same as GitHub or my blog platform?", a: "Core Markdown syntax renders consistently across most platforms, but some platforms support extra, non-standard syntax (certain GitHub-specific features, for instance) that may render slightly differently elsewhere — treat this as a close preview, and check the final platform for anything unusual." },
+      { q: "Will it render exactly the same as my blog platform or another Markdown site?", a: "Core Markdown syntax renders consistently across most platforms, but some platforms support extra, non-standard syntax (certain platform-specific features, for instance) that may render slightly differently elsewhere — treat this as a close preview, and check the final platform for anything unusual." },
     ],
     related: ["switch-text-between-uppercase-lowercase-title-case"],
   },

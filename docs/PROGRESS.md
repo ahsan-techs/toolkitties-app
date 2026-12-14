@@ -2,6 +2,28 @@
 
 Owner and author: Ahsan Ali. Last updated: 2026-12-11.
 
+## Clean-up round (2026-12-11, after Stage 1)
+- Payments removed completely: support plans, pricing section, refund page (now redirects to /terms), billing and
+  refund wording, FAQ mentions, footer and menu links. Privacy and Terms now say: no accounts, no payments, no forms.
+  Note for later: donations may be added again when traffic grows. Nothing about this is public.
+- Contact form removed: component, API route, privacy text and the delivery environment variables. The Contact page now
+  shows the four profile links (TikTok, Instagram, X, YouTube) with the 1 to 2 day reply note; the footer has the same
+  links with rel="noopener noreferrer"; both Person and Organization schema list them as sameAs.
+- About page rewritten from the facts supplied by the owner (469 words in the page body).
+- Emails: none left in the current files of the repository (checked everywhere except node_modules, .git and .next).
+  The Email option in the share bar and an example address in a placeholder were removed. Old commits still carry
+  Gmail addresses in their metadata; history has not been rewritten.
+- Commit address is now the GitHub no-reply form (ID + username). No co-author lines.
+- No GitHub link, Issues link or repository reference on any public page.
+- Tool count: the real number is 67 (all working). Every "50+", "60+", "66+" and "67+" was replaced with 67, in all
+  languages. A TOOL_COUNT constant exists in lib/site-config.ts.
+- Overlapping posts merged: how-to-flip-or-mirror-an-image now redirects (permanent) to how-to-rotate-or-flip-an-image;
+  neither had impressions. The kept post is still short and is in the Stage 2 upgrade list.
+- robots.txt: old version allowed every crawler and listed seven named crawlers; new version has one rule allowing every
+  crawler. Neither version contains a Disallow line.
+- ESLint: not added. It reports errors in existing code (hook-order errors in ToolWorkspace.tsx and others) that need
+  a refactor, and an installed ESLint would make the production build fail on them.
+
 ## Stage 1: ownership and identity (done, 2026-12-11)
 - Author: post bylines read "By Ahsan Ali" and link to /about; Article schema author is a Person (Ahsan Ali, url /about);
   the About page carries Person and Organization (founder) schema; the home page Organization names the founder;
@@ -16,10 +38,7 @@ Owner and author: Ahsan Ali. Last updated: 2026-12-11.
   or fonts.gstatic.com; checked in the built HTML and CSS.
 - Email addresses: none left in site pages, schema, security.txt, config or docs. The old mailto feedback form was
   replaced by /api/contact plus a form component.
-- Contact form: shown only when RESEND_API_KEY, CONTACT_TO_EMAIL and CONTACT_FROM_EMAIL exist in the hosting
-  environment (set them, then redeploy). Features: hidden field, minimum fill time, same-origin check, per-visitor and
-  global hourly limits, reply address validated, nothing stored, no tracking scripts. Until then the page says the
-  form is not available and points to the About and How it works pages.
+- Contact form: built, then removed in the clean-up round above.
 - robots.txt: one rule that allows every crawler (named crawler entries removed; access is unchanged).
 - Product names of third-party assistants were removed from public pages, comments and docs.
 
@@ -39,5 +58,5 @@ None yet.
 ## Pending
 - Stage 2: upgrade the 47 posts in priority order (first: how-to-write-a-quotation-or-estimate).
 - Decision wanted: the two overlapping image posts listed at the end of docs/content-triage.md.
-- Needed from the owner: About details, profile links, a realistic response time, and the delivery service for the form.
+- Needed from the owner: check that the TikTok, Instagram and X profile links open (they could not be fetched automatically); run the Rich Results Test and the DevTools check on /how-it-works.
 - Note: the git history still contains the previous commit address; history was not rewritten.

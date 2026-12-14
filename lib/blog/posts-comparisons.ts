@@ -242,7 +242,7 @@ export const comparisonPosts: Post[] = [
       },
     ],
     faqs: [
-      { q: "Is Toolkitties really free with no catch?", a: "Yes. There's no daily task limit, no account requirement for the tools, and no file size cap beyond what your own device's memory can handle. The site is supported by optional supporter plans, not by limiting the free tools." },
+      { q: "Is Toolkitties really free with no catch?", a: "Yes. There's no daily task limit and no account requirement for the tools. The site has no paid plan and shows no ads, so nothing in the free tools is held back to push an upgrade." },
       { q: "Why don't more sites work this way?", a: "Processing a file in the browser instead of on a server is more work to build for the kind of complex, multi-step tools iLovePDF and Smallpdf also offer (editing, e-signatures, OCR) — which is part of why Toolkitties has been adding these the same way, one at a time, rather than all at once." },
       { q: "Does 'processed in your browser' mean it works offline?", a: "For most tools, yes, once the page has loaded — merging, compressing, converting and similar tasks don't need an internet connection after that. A few tools, like AI PDF Chat, need to download a small model the first time, which does need a connection." },
     ],

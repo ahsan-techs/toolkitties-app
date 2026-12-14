@@ -816,7 +816,7 @@ export default function ToolWorkspace({ tool, initialOpts, initialText }: { tool
                 <TextField label="Name" value={opts.vcardName || ""} onChange={(v) => setOpt("vcardName", v)} placeholder="Jane Doe" />
                 <TextField label="Organization (optional)" value={opts.vcardOrg || ""} onChange={(v) => setOpt("vcardOrg", v)} placeholder="Acme Inc." />
                 <TextField label="Phone (optional)" value={opts.vcardPhone || ""} onChange={(v) => setOpt("vcardPhone", v)} placeholder="+1 555 0100" />
-                <TextField label="Email (optional)" value={opts.vcardEmail || ""} onChange={(v) => setOpt("vcardEmail", v)} placeholder="jane@example.com" />
+                <TextField label="Email (optional)" value={opts.vcardEmail || ""} onChange={(v) => setOpt("vcardEmail", v)} placeholder="Optional" />
                 <TextField label="Website (optional)" value={opts.vcardUrl || ""} onChange={(v) => setOpt("vcardUrl", v)} placeholder="https://example.com" />
                 <p className="text-xs text-slate">Scanning this offers to save the contact directly — no retyping.</p>
               </>

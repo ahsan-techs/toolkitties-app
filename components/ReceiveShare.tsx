@@ -67,7 +67,7 @@ export default function ReceiveShare({ peerId, expectedName }: { peerId: string;
           <div className="mt-4 w-full rounded-2xl border border-ink/10 bg-sand/30 p-5 text-left">
             <p className="text-sm font-medium text-ink">Tired of uploading files to someone else&apos;s server?</p>
             <p className="mt-1 text-sm text-slate">
-              Toolkitties has 67+ free tools — compress, convert, sign, and edit files — that run entirely in your own browser, just like
+              Toolkitties has 67 free tools — compress, convert, sign, and edit files — that run entirely in your own browser, just like
               the transfer you just received.
             </p>
             <Link href="/all-tools" className="mt-3 inline-block rounded-full bg-ink px-5 py-2.5 text-xs font-semibold text-white hover:bg-ink/85">

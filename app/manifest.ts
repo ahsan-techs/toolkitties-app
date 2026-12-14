@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Toolkitties — Free Online Tools",
     short_name: "Toolkitties",
-    description: "67+ free, private PDF, image, and developer tools that run entirely in your browser — no uploads, no signup.",
+    description: "67 free, private PDF, image, and developer tools that run entirely in your browser — no uploads, no signup.",
     start_url: "/",
     display: "standalone",
     background_color: "#F5F6F3",

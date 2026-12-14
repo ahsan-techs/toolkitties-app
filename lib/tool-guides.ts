@@ -8,6 +8,8 @@ export const toolGuides: Record<string, string[]> = {
   "invoice-generator": ["how-to-write-an-invoice", "invoice-vs-quotation-vs-proposal"],
   "quotation-generator": ["how-to-write-a-quotation-or-estimate", "invoice-vs-quotation-vs-proposal"],
   "proposal-generator": ["how-to-write-a-business-proposal", "invoice-vs-quotation-vs-proposal"],
+  "flip-image": ["how-to-rotate-or-flip-an-image"],
+  "rotate-image": ["how-to-rotate-or-flip-an-image"],
   "resize-image": ["how-to-resize-a-photo", "resize-photo-for-passport-photo-upload"],
   "vat-calculator": ["how-to-add-vat-or-sales-tax"],
 };

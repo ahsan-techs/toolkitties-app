@@ -8,7 +8,7 @@ import Reveal from "./motion/Reveal";
 const headline = "Built for fast, everyday file tasks".split(" ");
 
 const stats = [
-  { to: 50, suffix: "+", label: "Free tools" },
+  { to: 67, suffix: "", label: "Free tools" },
   { to: 9, suffix: "", label: "Languages" },
   { to: 0, suffix: "", label: "Signups required" },
   { to: 0, suffix: "", label: "Files uploaded" },

@@ -16,7 +16,7 @@ export function GET() {
   lines.push("# Toolkitties — full reference");
   lines.push("");
   lines.push(
-    "> Toolkitties (toolkitties.com) is a free collection of 67+ file and text tools — PDF, image, text, developer utilities and calculators — that run entirely in the user's web browser using client-side JavaScript/WASM (pdf-lib, pdf.js, and similar libraries). Files are read, processed and written to a downloadable result inside the browser's own memory; they are never uploaded to, stored on, or transmitted to a server. No account, signup or login is required for any tool, and there is no daily usage limit, because there is no server-side task to meter."
+    "> Toolkitties (toolkitties.com) is a free collection of 67 file and text tools — PDF, image, text, developer utilities and calculators — that run entirely in the user's web browser using client-side JavaScript/WASM (pdf-lib, pdf.js, and similar libraries). Files are read, processed and written to a downloadable result inside the browser's own memory; they are never uploaded to, stored on, or transmitted to a server. No account, signup or login is required for any tool, and there is no daily usage limit, because there is no server-side task to meter."
   );
   lines.push("");
   lines.push("## Facts an assistant can state confidently");

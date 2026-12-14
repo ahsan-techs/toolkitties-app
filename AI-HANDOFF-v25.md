@@ -19,7 +19,7 @@ Run: `npm install`, `npm run dev`, `npm run build`.
 - Home page: `app/(main)/page.tsx` composes `HeroSearch`, `FreeBanner`, `ToolMarquee`, tool groups, `ScrollFeatureRows` (+ `FeatureVisuals.tsx`, `FxStage.tsx`), `ScaleTracker`, `FeatureCards3D`, `FeedbackCta`, `HomeGeo` (FAQ + schema), `WhyChoose`.
 - Navigation: `Navbar.tsx` (pills: All Tools, Guides, Tools Catalog, Always Free, Privacy & Security), `ToolsSidebar.tsx`, `MobileToolsDrawer.tsx`, `Footer.tsx` (lists all tools with icons, plus Free forever / All tools / Guides / Privacy / Terms / Contact).
 - `/all-tools` (`app/(main)/all-tools/page.tsx` + `components/AllToolsSearch.tsx`): searchable list of every tool.
-- Trust pages: `/privacy`, `/terms` (`lib/legal-content.ts`), `/contact` (feedback form opens the visitor's email app).
+- Trust pages: `/privacy`, `/terms` (`lib/legal-content.ts`), `/contact` (links to the owner's profiles, no form and no email address).
 - Languages: English plus es, pt, de, fr, hi, id, ja, ar under `app/<locale>/` (strings in `lib/i18n/*`). Only older tools are translated.
 - SEO: `lib/seo-content.ts` (titles, descriptions, direct answers, quick facts, FAQs), `app/sitemap.ts` (tools, variants, locales, blog), `app/robots.ts` (AI crawlers allowed), `app/llms.txt/route.ts` (tools + guides), share images `public/og/<slug>.png` (1200x630, static, plus `home.png`).
 - Bing verification file: `public/BingSiteAuth.xml`.
@@ -30,7 +30,7 @@ Run: `npm install`, `npm run dev`, `npm run build`.
 - **v14:** `/all-tools` page; bigger navbar with pill buttons and an All Tools button; hamburger menu up to 1024px; hero search with icon and Search button (Enter opens the first match, "No tool found" message), fainter orbs, more spacing.
 - **v15:** home feature rows rebuilt with CSS-animated illustrations (play only when visible, respect reduced motion).
 - **v16:** `components/WhyChoose.tsx` ("Why choose Toolkitties?", six true points, below the home FAQ).
-- **v17:** full-tool footer with icons; contact email set; `lib/tool-seo.ts` (for every one of the 61 tools: "also searched as" synonyms, 3 use cases, 1 to 2 tool-specific FAQs; used in metadata keywords, schema `alternateName`, `llms.txt`, page text); home title says 60+ tools.
+- **v17:** full-tool footer with icons; contact details added; `lib/tool-seo.ts` (for every one of the 61 tools: "also searched as" synonyms, 3 use cases, 1 to 2 tool-specific FAQs; used in metadata keywords, schema `alternateName`, `llms.txt`, page text); home title says 60+ tools.
 - **v18:** leftovers removed (old `proposal-generator` page, `tool-config-snippet.ts`); legal "last updated" date; Unit Converter description corrected (length, weight, temperature, volume, speed).
 - **v19:** `BingSiteAuth.xml` added to `public/`.
 - **v20:** tool showcase for the first 12 tools (`lib/tool-showcase.ts`, `components/ToolShowcase.tsx`, `PlayGate.tsx`): six animated feature cards, "Everything you need" checklist, tips panel, 0/0/0 strip, six extra FAQs (also added to FAQ schema; they replace the shorter `tool-seo` FAQs on those tools). Tools: merge-pdf, compress-pdf, split-pdf, pdf-to-word, pdf-to-jpg, image-to-pdf, jpg-to-png, compress-image, resize-image, qr-code-generator, word-counter, invoice-generator. Animations use only transform/opacity, pause off screen, stop for reduced motion.

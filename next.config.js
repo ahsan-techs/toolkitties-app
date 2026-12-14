@@ -85,6 +85,10 @@ const nextConfig = {
         ["/age-calculator-tool", "/age-calculator"],
         ["/terms-of-service-2", "/terms"],
         ["/privacy-policy-2", "/privacy"],
+        // The payment system and its refund page were removed on 2026-12-11.
+        ["/refund", "/terms"],
+        // Merged into one post on 2026-12-11 (neither post had search impressions).
+        ["/blog/how-to-flip-or-mirror-an-image", "/blog/how-to-rotate-or-flip-an-image"],
         ["/feed", "/"],
         ["/comments/feed", "/"],
         ["/wp-login.php", "/"],

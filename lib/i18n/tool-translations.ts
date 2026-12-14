@@ -2,7 +2,7 @@ import type { Locale } from "@/lib/i18n/config";
 
 type ToolI18n = { slug: string; name: string };
 
-// Translated {slug, name} for every one of the 44 tools, in each of the 8
+// Translated {slug, name} for every one of the 67 tools, in each of the 8
 // languages. Keyed by the tool's English (base) slug from tools-data.ts.
 // Slugs for Hindi, Japanese, and Arabic are romanized/transliterated to keep
 // URLs simple and reliable, while the display "name" stays in native script.
