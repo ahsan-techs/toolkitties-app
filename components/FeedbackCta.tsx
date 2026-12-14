@@ -10,14 +10,14 @@ export default function FeedbackCta() {
             Found a bug or need a new tool?
           </h2>
           <p className="mt-2 text-sm text-slate md:text-base">
-            Tell us what is broken or what you would like to see. We read every message and use it to improve the tools.
+            Tell us what is broken or what you would like to see. The Contact page lists where to message Ahsan Ali, who usually replies within 1 to 2 days.
           </p>
         </div>
         <Link
-          href="/contact#feedback"
+          href="/contact"
           className="btn-premium whitespace-nowrap rounded-full bg-moss px-7 py-3 text-sm font-semibold text-paper hover:bg-moss/90"
         >
-          Send feedback
+          Contact
         </Link>
       </div>
     </section>

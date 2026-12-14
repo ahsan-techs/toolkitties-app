@@ -11,7 +11,7 @@ const toolCount = allTools.filter((t) => t.functional).length;
 // toolCount the rest of the footer uses, same locales list the language pages are
 // built from) — nothing invented just to fill out a trust-badge row.
 const trustBadges = [
-  { icon: "🛠️", text: `${toolCount}+ free tools` },
+  { icon: "🛠️", text: `${toolCount} free tools` },
   { icon: "🔒", text: "Files never uploaded" },
   { icon: "🌍", text: `${locales.length + 1} languages` },
   { icon: "🚫", text: "No ads, no tracking" },

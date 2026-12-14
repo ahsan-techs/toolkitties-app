@@ -76,7 +76,7 @@ export default function HomeGeo() {
         <div className="glass rounded-3xl bg-white/80 p-8 md:p-10">
           <h2 className="font-display text-2xl font-semibold text-ink">Privacy by design, not by promise</h2>
           <p className="mt-3 text-base text-slate">
-            Most online file tools upload your document to a server before doing anything with it. Toolkitties works the other way around: the tool is delivered to your browser and does the work there. Your file never leaves your device, so there is no copy of it for us to store, share, or lose — which is why the platform is GDPR-friendly by design.
+            Most online file tools upload your document to a server before doing anything with it. Toolkitties works the other way around: the tool is delivered to your browser and does the work there. Your file never leaves your device, so there is no copy of it for us to store, share, or lose.
           </p>
         </div>
         </Reveal>
