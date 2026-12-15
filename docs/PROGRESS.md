@@ -21,6 +21,11 @@ Owner and author: Ahsan Ali. Last updated: 2026-12-11.
   neither had impressions. The kept post is still short and is in the Stage 2 upgrade list.
 - robots.txt: old version allowed every crawler and listed seven named crawlers; new version has one rule allowing every
   crawler. Neither version contains a Disallow line.
+- Old commit metadata: of 97 commits, 95 were authored with a Gmail address (two different addresses) and 2 with the
+  no-reply address. History was not rewritten. New commits use the no-reply address with the numeric id.
+- Decision to confirm: /refund had 1 impression in the last 28 days and 0 clicks. It now redirects to /terms because the
+  payment system was removed on the owner's instruction. Tell me if it should be handled differently.
+- Redirects are permanent and are sent by the host as status 308, which search engines treat like 301.
 - ESLint: not added. It reports errors in existing code (hook-order errors in ToolWorkspace.tsx and others) that need
   a refactor, and an installed ESLint would make the production build fail on them.
 
