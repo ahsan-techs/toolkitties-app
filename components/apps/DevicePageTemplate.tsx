@@ -6,7 +6,7 @@ import InstallPanel from "@/components/apps/InstallPanel";
 
 const benefits = [
   { icon: "⚡", title: "Opens instantly", text: "Launches straight from your home screen or app list — no browser chrome, no typing the address." },
-  { icon: "📶", title: "Works when you’re offline", text: "Pages you’ve already opened stay available even with no connection, so a half-finished task isn’t stuck waiting on Wi-Fi." },
+  { icon: "📶", title: "Opened pages still load offline", text: "Pages you have already opened can still load without a connection, and tools whose code has already loaded keep working. Tools that download something first (text recognition, PDF question answering) or use an outside service (exchange rates, file sharing) need a connection." },
   { icon: "🔒", title: "Nothing extra to trust", text: "It’s the same Toolkitties running in your browser’s engine — no separate app binary, no app-store account, no extra permissions to grant." },
 ];
 

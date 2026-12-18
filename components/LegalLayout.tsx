@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Link from "next/link";
 import { LAST_UPDATED, LAST_UPDATED_ISO, SITE_URL } from "@/lib/site-config";
 import type { LegalSection } from "@/lib/legal-content";
 
@@ -84,6 +85,11 @@ export default function LegalLayout({
             ))}
           </article>
         </div>
+        <nav aria-label="Related pages" className="mt-12 flex flex-wrap gap-3 text-sm font-semibold">
+          <Link href="/about" className="rounded-full border border-ink/15 bg-white px-5 py-2.5 text-ink hover:border-moss hover:text-moss">About Ahsan Ali</Link>
+          <Link href="/how-it-works" className="rounded-full border border-ink/15 bg-white px-5 py-2.5 text-ink hover:border-moss hover:text-moss">How it works</Link>
+          <Link href="/contact" className="rounded-full border border-ink/15 bg-white px-5 py-2.5 text-ink hover:border-moss hover:text-moss">Contact</Link>
+        </nav>
       </main>
       <Footer />
     </>

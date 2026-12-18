@@ -49,7 +49,7 @@ export default function ScaleTracker() {
             ))}
           </h2>
           <Reveal delay={0.1} y={16}>
-            <p className="text-sm text-paper/70 md:text-base">No signup, no uploads — everything runs in your browser</p>
+            <p className="text-sm text-paper/70 md:text-base">No signup. For the tools that run in the browser, your file stays on your device</p>
           </Reveal>
         </div>
 

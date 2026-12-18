@@ -2,100 +2,211 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { allTools } from "@/lib/tools-data";
-import { SITE_URL, SOCIAL_LINKS, SOCIAL_URLS } from "@/lib/site-config";
+import SocialIcons from "@/components/SocialIcons";
+import { SITE_URL, SOCIAL_URLS, TOOL_COUNT } from "@/lib/site-config";
 
-const url = `${SITE_URL}/about`;
-const title = "About Toolkitties: Free, Private Online Tools";
+const OWNER = "Ahsan Ali";
+const ROLE = "Founder, owner and developer of Toolkitties";
+const title = "Ahsan Ali: Founder and Developer of Toolkitties";
 const description =
-  "Toolkitties is a free set of online tools built by Ahsan Ali. They run in your browser with no signup, and each page says what its tool can and cannot do.";
+  "Ahsan Ali is the founder, owner and developer of Toolkitties, a free set of online tools that run in your browser. Read his story and how to reach him.";
+const url = `${SITE_URL}/about`;
+const personId = `${url}#ahsan-ali`;
+const photoUrl = `${SITE_URL}/images/ahsan-ali.jpg`;
+const ogImage = "/og/about.png";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, siteName: "Toolkitties", type: "website", images: [{ url: "/og/home.png", width: 1200, height: 630, alt: "About Toolkitties" }] },
-  twitter: { card: "summary_large_image", title, description, images: ["/og/home.png"] },
+  openGraph: {
+    title,
+    description,
+    url,
+    siteName: "Toolkitties",
+    type: "profile",
+    images: [{ url: ogImage, width: 1200, height: 630, alt: "Ahsan Ali, founder and developer of Toolkitties" }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: [ogImage] },
 };
 
-const principles = [
-  { icon: "💸", title: "Free, really", copy: "No account, no trial, no paid plans and nothing gated behind payment. You open a tool and use it." },
-  { icon: "🔒", title: "Private by design", copy: "For the tools that run in the browser, your file stays on your own device and is not uploaded to a Toolkitties server." },
-  { icon: "🧭", title: "Honest about limits", copy: "Each page says what its tool does and does not do. For example, PDF to Word copies text only, and Unlock PDF needs the password." },
-  { icon: "⚡", title: "Simple and fast", copy: "No installs, no pop-ups and no waiting for an email. It works on a phone, tablet or computer." },
+// The name is always shown in the accent colour and bold, never as plain text.
+function Name() {
+  return <strong className="font-semibold text-moss">{OWNER}</strong>;
+}
+
+// Shows any "Ahsan Ali" inside a plain string in the accent colour (the schema keeps the plain text).
+function WithName({ text }: { text: string }) {
+  const parts = text.split(OWNER);
+  return (
+    <>
+      {parts.map((part, i) => (
+        <span key={i}>
+          {part}
+          {i < parts.length - 1 ? <Name /> : null}
+        </span>
+      ))}
+    </>
+  );
+}
+
+const faqs: { q: string; a: string }[] = [
+  { q: "Who owns Toolkitties?", a: "Toolkitties is owned by Ahsan Ali, who is also its founder." },
+  { q: "Who is the developer?", a: "Ahsan Ali is the developer of Toolkitties. He is a developer and website builder from Pakistan." },
+  { q: "Is Toolkitties free?", a: "Yes. Every tool is free to use, with no account, no ads and no paid plan." },
+  {
+    q: "Are my files uploaded?",
+    a: "For the tools that run in the browser, no: your file stays on your device. A few tools download an engine or a model first, or use a public service, and the How it works page lists each one. None of them sends your file to a Toolkitties server.",
+  },
+  {
+    q: "Why does Toolkitties exist?",
+    a: "It gives people a free, private place to work on sensitive files without fear, as an alternative to sites that are full of ads or sit behind a paywall. It started in 2026.",
+  },
+  {
+    q: "How can I contact the owner?",
+    a: "Message Ahsan Ali on TikTok, Instagram, X or YouTube. He usually replies on TikTok and Instagram within 1 to 2 days. The Contact page has the links.",
+  },
 ];
 
+const promises = [
+  { title: "Privacy first", copy: "Privacy comes first whenever I decide how a tool should work." },
+  { title: "Trust through plain words", copy: "I say plainly what a tool does, and where it has limits, its page says so." },
+  { title: "No leaks from servers", copy: "For the tools that really run in the browser, your file stays on your device, so there is no server copy that could leak." },
+  { title: "Free, with no ads and no paid walls", copy: "There is no account, no paid plan and nothing hidden behind payment." },
+  { title: "Honest about limits", copy: "If a tool needs a download or an outside service, I say so instead of hiding it." },
+  { title: "No hidden uploads for browser tools", copy: "You do not have to take my word for it. The How it works page shows how to check it yourself." },
+];
+
+const person = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": `${url}#profile`,
+  url,
+  name: title,
+  description,
+  dateModified: "2026-12-16",
+  mainEntity: {
+    "@type": "Person",
+    "@id": personId,
+    name: OWNER,
+    jobTitle: ROLE,
+    url,
+    image: { "@type": "ImageObject", url: photoUrl, width: 800, height: 800 },
+    description: "Founder, owner and developer of Toolkitties. Developer and website builder from Pakistan.",
+    nationality: { "@type": "Country", name: "Pakistan" },
+    alumniOf: {
+      "@type": "EducationalOrganization",
+      name: "Stars College",
+      address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
+    },
+    worksFor: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Toolkitties", url: SITE_URL },
+    sameAs: SOCIAL_URLS,
+  },
+};
+
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": `${SITE_URL}/#organization`,
+  name: "Toolkitties",
+  url: SITE_URL,
+  logo: `${SITE_URL}/icon`,
+  foundingDate: "2026",
+  founder: { "@type": "Person", "@id": personId, name: OWNER, url },
+  sameAs: SOCIAL_URLS,
+};
+
+const faqPage = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
+const h2 = "font-display text-2xl font-semibold text-ink md:text-3xl";
+const p = "mt-3 text-base leading-7 text-slate";
+
 export default function AboutPage() {
-  const count = allTools.filter((t) => t.functional).length;
-
-  const jsonLd = [
-    {
-      "@context": "https://schema.org",
-      "@type": "AboutPage",
-      name: title,
-      url,
-      description,
-      isPartOf: { "@type": "WebSite", name: "Toolkitties", url: SITE_URL },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": `${SITE_URL}/about#ahsan-ali`,
-      name: "Ahsan Ali",
-      url,
-      description: "Developer and website builder from Pakistan. Builds and runs Toolkitties.",
-      sameAs: SOCIAL_URLS,
-      worksFor: { "@type": "Organization", name: "Toolkitties", url: SITE_URL },
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": `${SITE_URL}/#organization`,
-      name: "Toolkitties",
-      url: SITE_URL,
-      logo: `${SITE_URL}/icon`,
-      founder: { "@type": "Person", "@id": `${SITE_URL}/about#ahsan-ali`, name: "Ahsan Ali", url },
-      sameAs: SOCIAL_URLS,
-    },
-  ];
-
   return (
     <>
       <Navbar />
       <main id="main-content" className="container-content py-14 md:py-20">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <header className="max-w-3xl">
-          <p className="inline-block rounded-full border border-moss/20 bg-white/60 px-4 py-1.5 text-sm font-medium text-moss">About us</p>
-          <h1 className="mt-4 font-display text-4xl font-semibold leading-tight text-ink md:text-5xl">
-            About Toolkitties and the person behind it
-          </h1>
-          <p className="mt-4 text-base leading-7 text-slate md:text-lg">
-            I am Ahsan Ali, a developer and website builder from Pakistan. I hold an FSc in Pre-Medical and I am a Hafiz-e-Quran.
-            I built Toolkitties, a free collection of {count} online tools for PDFs, images, text, developers and small businesses,
-            and I run it today.
-          </p>
+        {[person, organization, faqPage].map((d, i) => (
+          <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(d) }} />
+        ))}
+
+        <header className="flex flex-col items-center gap-8 md:flex-row-reverse md:items-center md:justify-between md:gap-12">
+          <picture className="shrink-0">
+            <source
+              type="image/webp"
+              srcSet="/images/ahsan-ali-400.webp 400w, /images/ahsan-ali.webp 800w"
+              sizes="(min-width: 768px) 288px, 240px"
+            />
+            <img
+              src="/images/ahsan-ali.jpg"
+              width={800}
+              height={800}
+              alt="Ahsan Ali, founder and developer of Toolkitties"
+              decoding="async"
+              className="aspect-square h-60 w-60 rounded-[2rem] border border-ink/15 object-cover shadow-[0_20px_50px_rgba(21,23,26,0.14)] md:h-72 md:w-72"
+            />
+          </picture>
+          <div className="max-w-2xl text-center md:text-left">
+            <p className="inline-block rounded-full border border-moss/20 bg-white/60 px-4 py-1.5 text-sm font-medium text-moss">About</p>
+            <h1 className="mt-4 font-display text-5xl font-bold leading-[1.05] text-moss md:text-7xl">Ahsan Ali</h1>
+            <p className="mt-4 text-xl font-semibold text-ink md:text-2xl">Founder, owner and developer of Toolkitties</p>
+            <p className="mt-1 text-base text-slate md:text-lg">Developer and website builder from Pakistan</p>
+            <SocialIcons className="mt-6 justify-center md:justify-start" />
+          </div>
         </header>
 
+        <section className="mt-16 max-w-3xl" aria-labelledby="who">
+          <h2 id="who" className={h2}>Who is behind Toolkitties</h2>
+          <p className={p}>
+            I am <Name />, the founder, owner and developer of Toolkitties. I am a developer and website builder from Pakistan, and I started
+            Toolkitties in 2026. I run the site myself, so there is one person to ask when something is wrong or missing.
+          </p>
+        </section>
+
+        <section className="mt-12 max-w-3xl" aria-labelledby="background">
+          <h2 id="background" className={h2}>My background</h2>
+          <p className={p}>
+            My education is an FSc in Pre-Medical at Stars College, Lahore, Pakistan. I am also a Hafiz-e-Quran, someone who has memorised the Holy
+            Qur&apos;an. Today I work as a developer and website builder, and Toolkitties is the project I run.
+          </p>
+        </section>
+
         <section className="mt-12 max-w-3xl" aria-labelledby="why">
-          <h2 id="why" className="font-display text-2xl font-semibold text-ink">Why Toolkitties exists</h2>
-          <p className="mt-3 text-base leading-7 text-slate">
-            The site has three aims. The first is to help people solve everyday problems quickly, such as merging a PDF, shrinking a
-            photo, counting words or working out a total, without hunting for an installer or opening an account.
+          <h2 id="why" className={h2}>Why I started Toolkitties in 2026</h2>
+          <p className={p}>
+            I wanted a place where people can work on sensitive files without fear. A lot of websites that offer simple tools are boring to use,
+            full of ads, or locked behind a payment. I wanted a free alternative that respects the person using it.
           </p>
-          <p className="mt-3 text-base leading-7 text-slate">
-            The second is to save people money. Every tool on the site is free to use, and there are no paid plans, so a small job does
-            not turn into a subscription.
+          <p className={p}>
+            That starts with trust. If a tool asks you to open a contract, an ID scan or a medical report, you should be able to see what happens to
+            it. So the site explains how it works, says where a tool has limits, and shows you how to check the claims yourself.
           </p>
-          <p className="mt-3 text-base leading-7 text-slate">
-            The third is privacy. For the tools that really run in the browser, your file stays on your own device while the work is
-            done. That removes a risk that comes with upload-based tools: files stored on someone else&apos;s servers can leak.
+        </section>
+
+        <section className="mt-12" aria-labelledby="promise">
+          <h2 id="promise" className={h2}>What I promise</h2>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+            {promises.map((x) => (
+              <li key={x.title} className="rounded-[24px] border border-ink/[0.06] bg-white/70 p-6 shadow-[0_8px_30px_rgba(21,23,26,0.03)] backdrop-blur">
+                <h3 className="font-display text-lg font-semibold text-ink">{x.title}</h3>
+                <p className="mt-1.5 text-sm leading-6 text-slate">{x.copy}</p>
+              </li>
+            ))}
+          </ul>
+          <p className={`${p} max-w-3xl`}>
+            You can verify the browser claim in a few minutes: the <Link href="/how-it-works" className="bl-link">How it works</Link> page shows which
+            outside services a tool may contact and how to watch your own browser.
           </p>
         </section>
 
         <section className="mt-12 max-w-3xl" aria-labelledby="browser">
-          <h2 id="browser" className="font-display text-2xl font-semibold text-ink">Which tools run only in your browser, and which do not</h2>
-          <p className="mt-3 text-base leading-7 text-slate">
-            Most tools process your file entirely inside your browser, and nothing you open is sent to a Toolkitties server. A few tools
+          <h2 id="browser" className={h2}>Which tools run only in your browser, and which do not</h2>
+          <p className={p}>
+            Most of the {TOOL_COUNT} tools process your file entirely inside your browser, and nothing you open is sent to a Toolkitties server. A few tools
             need to download something or contact an outside service first, and it is better to say so plainly:
           </p>
           <ul className="mt-3 grid gap-2 text-base leading-7 text-slate">
@@ -104,34 +215,35 @@ export default function AboutPage() {
             <li>The Invoice Generator asks a public exchange-rate service for current currency rates.</li>
             <li>The file-sharing tool connects two browsers through a public broker. The file itself is encrypted between the two browsers.</li>
           </ul>
-          <p className="mt-3 text-base leading-7 text-slate">
-            None of these sends the document you chose to a Toolkitties server. The <Link href="/how-it-works" className="bl-link">How it works</Link> page
-            lists every outside service and shows how to check it yourself in your browser&apos;s DevTools.
-          </p>
+          <p className={p}>None of these sends the document you chose to a Toolkitties server.</p>
         </section>
 
-        <div className="mt-12 grid max-w-4xl gap-5 sm:grid-cols-2">
-          {principles.map((p) => (
-            <div key={p.title} className="rounded-[24px] border border-ink/[0.06] bg-white/70 p-6 shadow-[0_8px_30px_rgba(21,23,26,0.03)] backdrop-blur">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-moss/10 to-gold/20 text-2xl" aria-hidden="true">{p.icon}</span>
-              <h3 className="mt-4 font-display text-lg font-semibold text-ink">{p.title}</h3>
-              <p className="mt-1.5 text-sm leading-6 text-slate">{p.copy}</p>
-            </div>
-          ))}
-        </div>
+        <section className="mt-12 max-w-3xl" aria-labelledby="faq">
+          <h2 id="faq" className={h2}>Frequently asked questions</h2>
+          <dl className="mt-5 grid gap-5">
+            {faqs.map((f) => (
+              <div key={f.q} className="rounded-[20px] border border-ink/[0.06] bg-white/70 p-5">
+                <dt className="font-display text-lg font-semibold text-ink">{f.q}</dt>
+                <dd className="mt-1.5 text-base leading-7 text-slate"><WithName text={f.a} /></dd>
+              </div>
+            ))}
+          </dl>
+        </section>
 
         <section className="mt-14 max-w-3xl rounded-3xl bg-ink p-8 text-paper" aria-labelledby="reach">
-          <h2 id="reach" className="font-display text-2xl font-semibold">How to reach me</h2>
+          <h2 id="reach" className="font-display text-2xl font-semibold md:text-3xl">Reach me</h2>
           <p className="mt-3 text-base leading-7 text-paper/80">
-            The quickest way is a direct message on TikTok or Instagram, where I usually reply within 1 to 2 days. I am also on X and
-            YouTube. To report a bug, suggest a tool or ask for a correction, see the <Link href="/contact" className="underline hover:no-underline">Contact page</Link>.
+            The quickest way is a direct message on TikTok or Instagram, where I usually reply within 1 to 2 days. I am also on X and YouTube.
+            To report a bug, suggest a tool or ask for a correction, see the <Link href="/contact" className="underline hover:no-underline">Contact page</Link>.
           </p>
-          <div className="mt-5 flex flex-wrap gap-3">
-            {SOCIAL_LINKS.map((l) => (
-              <a key={l.name} href={l.url} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-paper hover:bg-white/10">{l.name}</a>
-            ))}
-          </div>
+          <SocialIcons variant="buttons" className="mt-5" />
         </section>
+
+        <nav aria-label="Related pages" className="mt-10 flex flex-wrap gap-3 text-sm font-semibold">
+          <Link href="/how-it-works" className="rounded-full border border-ink/15 bg-white px-5 py-2.5 text-ink hover:border-moss hover:text-moss">How it works</Link>
+          <Link href="/privacy" className="rounded-full border border-ink/15 bg-white px-5 py-2.5 text-ink hover:border-moss hover:text-moss">Privacy</Link>
+          <Link href="/contact" className="rounded-full border border-ink/15 bg-white px-5 py-2.5 text-ink hover:border-moss hover:text-moss">Contact</Link>
+        </nav>
       </main>
       <Footer />
     </>

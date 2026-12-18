@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { SITE_URL, SOCIAL_LINKS } from "@/lib/site-config";
+import SocialIcons from "@/components/SocialIcons";
+import Link from "next/link";
+import { SITE_URL } from "@/lib/site-config";
 
 const title = "Contact Toolkitties and Report a Problem | Toolkitties";
 const description = "Message Ahsan Ali on TikTok, Instagram, X or YouTube to report a broken tool, suggest a new one or ask for a correction. Replies usually take 1 to 2 days.";
@@ -43,26 +45,14 @@ export default function ContactPage() {
             Contact Toolkitties
           </h1>
           <p className="mt-4 text-base text-slate md:text-lg">
-            Toolkitties is built and run by Ahsan Ali. The quickest way to reach him is a direct message on TikTok or Instagram,
+            Toolkitties is built and run by <Link href="/about" className="font-semibold text-moss hover:underline">Ahsan Ali</Link>, its founder, owner and developer. The quickest way to reach him is a direct message on TikTok or Instagram,
             where he usually replies within 1 to 2 days. He is also on X and YouTube.
           </p>
         </header>
 
         <section className="mt-10" aria-labelledby="profiles-title">
           <h2 id="profiles-title" className="font-display text-2xl font-semibold text-ink">Message me here</h2>
-          <div className="mt-5 flex flex-wrap gap-3">
-            {SOCIAL_LINKS.map((l) => (
-              <a
-                key={l.name}
-                href={l.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-premium rounded-full bg-ink px-7 py-3 text-sm font-semibold text-paper hover:bg-ink/85"
-              >
-                {l.name}
-              </a>
-            ))}
-          </div>
+          <SocialIcons variant="buttons" className="mt-5" />
           <p className="mt-4 max-w-2xl text-sm leading-6 text-slate">
             These are ordinary links to other websites. Each service handles your message under its own rules, and the Toolkitties site does not see it.
           </p>

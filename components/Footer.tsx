@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SOCIAL_LINKS } from "@/lib/site-config";
+import SocialIcons from "@/components/SocialIcons";
 import { allTools, toolGroups } from "@/lib/tools-data";
 import { locales, localeLabels } from "@/lib/i18n/config";
 
@@ -12,7 +12,7 @@ const toolCount = allTools.filter((t) => t.functional).length;
 // built from) — nothing invented just to fill out a trust-badge row.
 const trustBadges = [
   { icon: "🛠️", text: `${toolCount} free tools` },
-  { icon: "🔒", text: "Files never uploaded" },
+  { icon: "🔒", text: "Browser tools keep files on your device" },
   { icon: "🌍", text: `${locales.length + 1} languages` },
   { icon: "🚫", text: "No ads, no tracking" },
 ];
@@ -110,12 +110,8 @@ export default function Footer() {
       </div>
 
       <div className="container-content mt-6 flex flex-col items-center justify-between gap-3 border-t border-ink/10 pt-6 text-xs text-slate md:flex-row">
-        <p>© {new Date().getFullYear()} Toolkitties. Built by <Link href="/about" className="font-medium text-ink hover:text-moss">Ahsan Ali</Link>. All files are processed locally in your browser.</p>
-        <nav aria-label="Social profiles" className="flex flex-wrap justify-center gap-x-5 gap-y-2 font-medium text-ink">
-          {SOCIAL_LINKS.map((l) => (
-            <a key={l.name} href={l.url} target="_blank" rel="noopener noreferrer" className="hover:text-moss">{l.name}</a>
-          ))}
-        </nav>
+        <p>© {new Date().getFullYear()} Toolkitties. Built by <Link href="/about" className="font-semibold text-moss hover:underline">Ahsan Ali</Link>, founder of Toolkitties. For the tools that run in the browser, your file stays on your device.</p>
+        <SocialIcons />
         <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-5 gap-y-2">
           <Link href="/#free" className="hover:text-moss">Free forever</Link>
           <Link href="/apps" className="hover:text-moss">Get the app</Link>
