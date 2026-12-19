@@ -110,7 +110,7 @@ export default function Footer() {
       </div>
 
       <div className="container-content mt-6 flex flex-col items-center justify-between gap-3 border-t border-ink/10 pt-6 text-xs text-slate md:flex-row">
-        <p>© {new Date().getFullYear()} Toolkitties. Built by <Link href="/about" className="font-semibold text-moss hover:underline">Ahsan Ali</Link>, founder of Toolkitties. For the tools that run in the browser, your file stays on your device.</p>
+        <p>© {new Date().getFullYear()} Toolkitties. Built by <Link href="/about" className="font-semibold text-ink underline decoration-moss underline-offset-2 hover:decoration-2">Ahsan Ali</Link>, founder of Toolkitties. For the tools that run in the browser, your file stays on your device.</p>
         <SocialIcons />
         <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-5 gap-y-2">
           <Link href="/#free" className="hover:text-moss">Free forever</Link>

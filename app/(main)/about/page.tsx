@@ -30,12 +30,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title, description, images: [ogImage] },
 };
 
-// The name is always shown in the accent colour and bold, never as plain text.
+// The name is always bold with an accent underline, never plain text. Dark text keeps it readable in every colour theme.
 function Name() {
-  return <strong className="font-semibold text-moss">{OWNER}</strong>;
+  return <strong className="font-semibold text-ink underline decoration-moss decoration-2 underline-offset-4">{OWNER}</strong>;
 }
 
-// Shows any "Ahsan Ali" inside a plain string in the accent colour (the schema keeps the plain text).
+// Shows any "Ahsan Ali" inside a plain string with the same highlight (the schema keeps the plain text).
 function WithName({ text }: { text: string }) {
   const parts = text.split(OWNER);
   return (
@@ -152,7 +152,7 @@ export default function AboutPage() {
           </picture>
           <div className="max-w-2xl text-center md:text-left">
             <p className="inline-block rounded-full border border-moss/20 bg-white/60 px-4 py-1.5 text-sm font-medium text-moss">About</p>
-            <h1 className="mt-4 font-display text-5xl font-bold leading-[1.05] text-moss md:text-7xl">Ahsan Ali</h1>
+            <h1 className="mt-4 font-display text-5xl font-bold leading-[1.05] text-ink md:text-7xl"><span className="border-b-[6px] border-moss pb-1">Ahsan Ali</span></h1>
             <p className="mt-4 text-xl font-semibold text-ink md:text-2xl">Founder, owner and developer of Toolkitties</p>
             <p className="mt-1 text-base text-slate md:text-lg">Developer and website builder from Pakistan</p>
             <SocialIcons className="mt-6 justify-center md:justify-start" />

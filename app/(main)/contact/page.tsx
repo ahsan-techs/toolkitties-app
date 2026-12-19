@@ -45,7 +45,7 @@ export default function ContactPage() {
             Contact Toolkitties
           </h1>
           <p className="mt-4 text-base text-slate md:text-lg">
-            Toolkitties is built and run by <Link href="/about" className="font-semibold text-moss hover:underline">Ahsan Ali</Link>, its founder, owner and developer. The quickest way to reach him is a direct message on TikTok or Instagram,
+            Toolkitties is built and run by <Link href="/about" className="font-semibold text-ink underline decoration-moss underline-offset-2 hover:decoration-2">Ahsan Ali</Link>, its founder, owner and developer. The quickest way to reach him is a direct message on TikTok or Instagram,
             where he usually replies within 1 to 2 days. He is also on X and YouTube.
           </p>
         </header>

@@ -13,7 +13,7 @@ export default function LocaleFooter({ locale }: { locale: Locale }) {
         <span className="font-display text-base font-semibold">Toolkitties</span>
         <p className="max-w-md text-sm text-slate">{t.footerTagline}</p>
         <p className="mt-4 text-xs text-slate">© {new Date().getFullYear()} Toolkitties. {t.footerCopyright}</p>
-        <p className="text-xs text-slate" dir="ltr">Built by <Link href="/about" className="font-semibold text-moss hover:underline">Ahsan Ali</Link>, founder of Toolkitties.</p>
+        <p className="text-xs text-slate" dir="ltr">Built by <Link href="/about" className="font-semibold text-ink underline decoration-moss underline-offset-2 hover:decoration-2">Ahsan Ali</Link>, founder of Toolkitties.</p>
         <SocialIcons className="mt-3 justify-center" />
       </div>
     </footer>

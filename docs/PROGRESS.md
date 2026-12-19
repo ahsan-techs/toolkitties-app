@@ -2,6 +2,17 @@
 
 Owner and author: Ahsan Ali. Last updated: 2026-12-11.
 
+## About page rebuilt as the owner page (2026-12-16)
+- /about now has: hero with the owner's photo (WebP with JPG fallback, fixed width and height), sections (who, background,
+  why, promises, which tools run only in the browser, six visible questions, reach), four inline-SVG brand icons (no outside
+  icon server), related links, and ProfilePage (Person), Organization and FAQPage schema. The FAQ text in the schema is
+  identical to the visible text (checked by script).
+- Photos are the supplied files, copied unchanged to public/images/. Share image for /about: public/og/about.png (1200x630, no face).
+- Footer on every page and language: "Built by Ahsan Ali, founder of Toolkitties", icons, and the sentence "For the tools that
+  run in the browser, your file stays on your device" in all nine languages. Menu and /apps offline claims were softened to match.
+- Checked in a real browser (Chromium): layout shift 0, no console messages, no requests to other hosts, tap targets 44px,
+  no horizontal overflow, readable in the default and the neon colour theme.
+
 ## Clean-up round (2026-12-11, after Stage 1)
 - Payments removed completely: support plans, pricing section, refund page (now redirects to /terms), billing and
   refund wording, FAQ mentions, footer and menu links. Privacy and Terms now say: no accounts, no payments, no forms.
